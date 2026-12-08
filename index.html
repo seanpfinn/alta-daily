@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alta — AI Stylist &amp; Digital Closet App | Dress With Confidence</title>
+<meta name="description" content="Alta is a free AI stylist and digital closet built around the clothes you already own. Daily outfits, virtual try-on, trip packing. TIME Best Invention of 2025.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1">
+<link rel="canonical" href="https://alta-daily.vercel.app/">
+<meta name="theme-color" content="#F4EFE6">
+<meta name="apple-itunes-app" content="app-id=6481705400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Alta">
+<meta property="og:url" content="https://alta-daily.vercel.app/">
+<meta property="og:title" content="Alta — Your personal AI stylist, built around the clothes you already own">
+<meta property="og:description" content="A week of outfits from one closet, tried on your own avatar before you wear them. Free on iPhone. TIME Best Invention of 2025.">
+<meta property="og:image" content="https://alta-daily.vercel.app/og/og-image.jpg">
+<meta property="og:image:secure_url" content="https://alta-daily.vercel.app/og/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Alta wordmark as a magazine masthead over a flat-lay of a blazer, sweater, trousers, pumps and bag from one closet.">
+<meta property="og:video" content="https://alta-daily.vercel.app/og/og-video.mp4">
+<meta property="og:video:url" content="https://alta-daily.vercel.app/og/og-video.mp4">
+<meta property="og:video:secure_url" content="https://alta-daily.vercel.app/og/og-video.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1200">
+<meta property="og:video:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@altadaily">
+<meta name="twitter:title" content="Alta — Your personal AI stylist that truly gets you">
+<meta name="twitter:description" content="Outfits from the clothes you already own, tried on your avatar first. Free on iPhone.">
+<meta name="twitter:image" content="https://alta-daily.vercel.app/og/og-image.jpg">
+<meta name="twitter:image:alt" content="The Alta wordmark as a magazine masthead over a flat-lay of clothes from one closet.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:opsz,wght@14..32,400..600&family=Spectral:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/avatar.webp" type="image/webp">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://alta-daily.vercel.app/#website", "url": "https://alta-daily.vercel.app/", "name": "Alta", "publisher": {"@id": "https://alta-daily.vercel.app/#org"}, "inLanguage": "en-US"}, {"@type": "Organization", "@id": "https://alta-daily.vercel.app/#org", "name": "Alta", "legalName": "Flagship AI, Inc.", "url": "https://www.altadaily.com/", "logo": "https://alta-daily.vercel.app/logo.svg", "email": "legal@altadaily.com", "address": {"@type": "PostalAddress", "streetAddress": "548 Market Street, PMB 17954", "addressLocality": "San Francisco", "addressRegion": "CA", "postalCode": "94104", "addressCountry": "US"}, "sameAs": ["https://www.instagram.com/alta/", "https://www.tiktok.com/@altadaily", "https://apps.apple.com/app/alta/id6481705400"]}, {"@type": "MobileApplication", "@id": "https://alta-daily.vercel.app/#app", "name": "Alta", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "description": "AI stylist and digital closet: daily outfits from your own clothes, virtual try-on on your avatar, trip packing and wishlist price-drop alerts.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "downloadUrl": "https://apps.apple.com/app/alta/id6481705400", "publisher": {"@id": "https://alta-daily.vercel.app/#org"}, "award": ["TIME Best Inventions of 2025", "Fast Company Next Big Things in Tech 2025"]}, {"@type": "Service", "@id": "https://alta-daily.vercel.app/#concierge", "name": "Alta Closet Concierge", "provider": {"@id": "https://alta-daily.vercel.app/#org"}, "description": "In-home closet tidying with the KonMari method and closet cataloguing into Alta by a KonMari-certified concierge.", "areaServed": ["New York, NY", "Washington, DC", "Miami, FL", "Los Angeles, CA", "Denver, CO", "San Francisco Bay Area, CA"]}, {"@type": "WebPage", "@id": "https://alta-daily.vercel.app/#webpage", "url": "https://alta-daily.vercel.app/", "name": "Alta — AI Stylist & Digital Closet App", "isPartOf": {"@id": "https://alta-daily.vercel.app/#website"}, "about": {"@id": "https://alta-daily.vercel.app/#app"}, "primaryImageOfPage": {"@id": "https://alta-daily.vercel.app/#ogimage"}, "video": {"@id": "https://alta-daily.vercel.app/#ogvideo"}, "inLanguage": "en-US"}, {"@type": "ImageObject", "@id": "https://alta-daily.vercel.app/#ogimage", "url": "https://alta-daily.vercel.app/og/og-image.jpg", "width": 1200, "height": 630}, {"@type": "VideoObject", "@id": "https://alta-daily.vercel.app/#ogvideo", "name": "Alta — the daily edition", "description": "The Alta masthead, a week of outfits from one closet, and the look tried on an avatar.", "thumbnailUrl": "https://alta-daily.vercel.app/og/og-image.jpg", "contentUrl": "https://alta-daily.vercel.app/og/og-video.mp4", "uploadDate": "2026-12-07", "duration": "PT8S", "width": 1200, "height": 630}, {"@type": "FAQPage", "@id": "https://alta-daily.vercel.app/#faq", "mainEntity": [{"@type": "Question", "name": "How do I book a concierge appointment?", "acceptedAnswer": {"@type": "Answer", "text": "Inquire on the Closet tab in the Alta app (Collection → Concierge), then enter your address, entry instructions and the time slots that work for you. Closet Concierge is live in NYC (Manhattan and Brooklyn), DC, Miami, LA, Denver and the San Francisco Bay Area. Every concierge is trained and certified by KonMari International."}}, {"@type": "Question", "name": "What can I expect during the appointment? Do I have to be there?", "acceptedAnswer": {"@type": "Answer", "text": "You can make the session collaborative. It includes a tidying and decluttering lesson from your Closet Concierge, who organizes your closet using the KonMari method and photographs the clothing, shoes and accessories that spark joy for you."}}, {"@type": "Question", "name": "How do I know my appointment is confirmed?", "acceptedAnswer": {"@type": "Answer", "text": "Alta sends a Google Calendar invite to confirm and connects you with your concierge by email."}}, {"@type": "Question", "name": "What does closet cataloguing mean?", "acceptedAnswer": {"@type": "Answer", "text": "Your concierge takes smartphone photos of the pieces you select and uploads them to Alta for you. They bring an over-the-door hook and a ring light."}}, {"@type": "Question", "name": "How long does it take?", "acceptedAnswer": {"@type": "Answer", "text": "Your first appointment is 3 hours, at a special rate for Alta members, and catalogues around 150 pieces. It includes the session, the photo upload, help coordinating from the Alta concierge team and a review of your digital closet afterward. Have your concierge focus on vintage and older pieces, since recent purchases can be added from links or by forwarding email receipts."}}, {"@type": "Question", "name": "What happens after the appointment?", "acceptedAnswer": {"@type": "Answer", "text": "Your concierge uploads your closet photos for you, and Alta's AI turns them into a digital closet."}}, {"@type": "Question", "name": "Can I gift a concierge session?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In the booking form, say the appointment is for someone else and add their contact information."}}, {"@type": "Question", "name": "What is your cancellation policy?", "acceptedAnswer": {"@type": "Answer", "text": "Cancellations within 24 hours of the appointment forfeit the appointment cost."}}]}]}</script>
+<style>
+:root{
+  --paper:#F4EFE6;--paper-2:#EAE3D6;--card:#FBF9F4;--ink:#121212;--ink-2:#2A2724;--muted:#5E574D;--rule:#CFC6B6;
+  --red:#B3261E;--red-ink:#A3221B;--on-ink:#F4EFE6;--on-ink-2:rgba(244,239,230,.76);--ring:#121212;
+  --serif:"Spectral",Georgia,"Times New Roman",serif;--sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;--mono:"DM Mono",ui-monospace,Menlo,monospace;
+  --s1:8px;--s2:12px;--s3:16px;--s4:24px;--s5:32px;--s6:48px;--s7:64px;--sec:clamp(64px,9vw,112px);
+  --lh-body:1.65;--lh-tight:1.06;--track-label:.12em;
+  --ease-out:cubic-bezier(.2,.7,.2,1);--ease-spring:cubic-bezier(.22,1.28,.36,1);--dur-1:.4s;--dur-2:.7s;
+  --wrap:1240px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/var(--lh-body) var(--sans);font-kerning:normal;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;text-wrap:balance;font-weight:600}
+p,li,dd{text-wrap:pretty}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+main>section,main>div{overflow-x:clip}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-80px;z-index:300;background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:600}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--ring);outline-offset:3px;border-radius:4px}
+.dark :focus-visible,.dark:focus-visible{--ring:#F4EFE6;outline-color:#F4EFE6}
+.serif{font-family:var(--serif)}
+.mono{font-family:var(--mono)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px/1 var(--sans);text-decoration:none;transition:transform .15s var(--ease-out),background .2s,color .2s;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink:hover{background:#000}
+.btn-line{border:1.5px solid currentColor}
+.btn-line:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn svg{width:18px;height:18px}
+.link{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .35s var(--ease-out);padding-bottom:2px}
+.link:hover,.link:focus-visible{background-size:100% 1.5px}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(244,239,230,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.scrolled{border-color:var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:var(--s4);height:64px}
+.top .brand{display:inline-flex;align-items:center;min-height:44px;opacity:0;transform:translateY(6px);transition:opacity .35s,transform .35s var(--ease-out);color:var(--ink)}
+.top.scrolled .brand{opacity:1;transform:none}
+.top .brand svg{width:64px;height:auto}
+.top nav{margin-left:auto}
+.top nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.top nav a{font:500 15px/1 var(--sans);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.top .acts{display:flex;gap:10px}
+.top .acts .btn{min-height:44px;padding:0 18px;font-size:15px}
+.menu-btn{display:none;margin-left:auto;min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;font:600 15px/1 var(--sans);color:var(--ink);cursor:pointer}
+.menu-panel{display:none}
+
+/* cover */
+.cover{padding:var(--s3) 0 var(--s6);position:relative}
+.folio{display:flex;justify-content:space-between;gap:var(--s3);font:500 12px/1.4 var(--mono);letter-spacing:var(--track-label);text-transform:uppercase;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:10px 0;min-height:24px;align-items:center}
+.folio span{display:inline-flex;align-items:center;min-height:24px}
+.masthead{color:var(--ink);margin:clamp(12px,2vw,24px) auto 0;width:min(100%,calc(36vh * 2.36),1060px)}
+.masthead svg{width:100%;height:auto}
+.cover-grid{display:grid;grid-template-columns:1fr minmax(260px,320px) 1fr;gap:var(--s5);align-items:start;margin-top:calc(-1 * clamp(110px,12vw,170px));position:relative}
+.cover-left{padding-top:calc(clamp(110px,12vw,170px) + 28px)}
+.cover-right{padding-top:calc(clamp(110px,12vw,170px) + 28px)}
+.cover h1{font:600 clamp(44px,5.2vw,76px)/1.0 var(--serif);letter-spacing:-.025em}
+.cover h1 em{font-style:italic;font-weight:600}
+.cover .lede{margin-top:var(--s4);font-size:18px;line-height:1.55;max-width:24em;color:var(--ink-2)}
+.cover .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5)}
+.cover .free{margin-top:var(--s3);font:500 13px/1.5 var(--mono);letter-spacing:.06em;color:var(--muted)}
+.figure{position:relative;z-index:2;margin:0}
+.figure img{width:100%;height:auto;filter:drop-shadow(0 24px 30px rgba(18,18,18,.14))}
+.credit{margin-top:var(--s3);font:500 italic 15px/1.5 var(--serif);color:var(--ink-2);text-align:center}
+.credit b{font-style:normal;font-weight:600}
+.lines{list-style:none;margin:0;padding:0;counter-reset:cl}
+.lines li+li{border-top:1px solid var(--rule)}
+.lines a{display:block;text-decoration:none;padding:18px 0;min-height:44px}
+.lines .k{display:block;font:600 clamp(22px,2vw,28px)/1.12 var(--serif);letter-spacing:-.02em}
+.lines .k em{font-style:italic}
+.lines .d{display:block;margin-top:6px;font-size:15px;line-height:1.5;color:var(--muted)}
+.lines a:hover .k{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
+.lines .big{font-size:clamp(34px,3.4vw,48px);line-height:1}
+
+/* chapter break */
+.break{background:var(--ink);color:var(--on-ink);min-height:86vh;display:grid;align-items:center;position:relative}
+.break .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,80px);align-items:end;width:100%}
+.break .num{font:500 italic clamp(140px,22vw,320px)/.8 var(--serif);color:transparent;-webkit-text-stroke:1.5px rgba(244,239,230,.55)}
+.break h2{font:600 clamp(42px,6.4vw,104px)/1.02 var(--serif);letter-spacing:-.03em;max-width:12em}
+.break h2 em{font-style:italic;color:#fff}
+.break .sub{margin-top:var(--s4);color:var(--on-ink-2);max-width:32em;font-size:18px;line-height:1.55}
+
+/* closet */
+.sec{padding:var(--sec) 0}
+.closet .wrap{display:grid;grid-template-columns:5fr 3fr 4fr;gap:clamp(24px,4vw,64px);align-items:center}
+.fact .n{font:600 clamp(96px,12vw,180px)/.86 var(--serif);letter-spacing:-.04em}
+.fact .l{margin-top:var(--s3);font-size:18px;line-height:1.5;max-width:16em}
+.fact .src{margin-top:var(--s2);font:500 12px/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.phone{position:relative;border-radius:36px;overflow:hidden;background:#fff;aspect-ratio:9/16;box-shadow:0 30px 60px -20px rgba(18,18,18,.35),0 0 0 1px rgba(18,18,18,.08)}
+.phone video,.phone img{width:100%;height:100%;object-fit:cover}
+.phone figcaption{position:absolute;left:12px;bottom:12px;background:rgba(18,18,18,.82);color:#fff;font:500 12px/1 var(--mono);letter-spacing:.06em;padding:8px 10px;border-radius:999px}
+.steps{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:var(--s2);padding:var(--s4) 0;border-bottom:1px solid var(--rule)}
+.steps .i{font:500 14px/1.7 var(--mono);color:var(--red-ink)}
+.steps h3{font:600 22px/1.15 var(--serif);letter-spacing:-.015em}
+.steps p{margin-top:var(--s1);font-size:16px;line-height:1.6;color:var(--ink-2)}
+
+/* week */
+.week{background:var(--paper-2)}
+.week-head{display:flex;justify-content:space-between;align-items:end;gap:var(--s5);margin-bottom:var(--s6)}
+.week-head h2{font:600 clamp(36px,4.4vw,60px)/1.04 var(--serif);letter-spacing:-.025em;max-width:13em}
+.week-head p{max-width:24em;color:var(--ink-2)}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--ink)}
+.day{all:unset;box-sizing:border-box;cursor:pointer;padding:14px 12px 16px;min-height:88px;border-right:1px solid var(--rule);position:relative;display:flex;flex-direction:column;gap:6px;transition:background .2s}
+.day:last-child{border-right:0}
+.day:hover{background:rgba(255,255,255,.45)}
+.day .dw{font:500 12px/1 var(--mono);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--muted)}
+.day .dd{font:600 30px/1 var(--serif)}
+.day .oc{font-size:14px;line-height:1.3;color:var(--ink-2)}
+.day[aria-selected=true]{background:var(--ink);color:var(--paper)}
+.day[aria-selected=true] .dw,.day[aria-selected=true] .oc{color:var(--on-ink-2)}
+.day[aria-selected=true]::after{content:"";position:absolute;left:12px;right:12px;bottom:8px;height:3px;background:var(--red);border-radius:2px}
+.day:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
+.stage{display:grid;grid-template-columns:8fr 4fr;gap:clamp(24px,3vw,48px);margin-top:var(--s5);align-items:start}
+.board{position:relative;aspect-ratio:4/3;background:var(--card);border-radius:6px;box-shadow:0 1px 0 rgba(18,18,18,.06),0 24px 48px -28px rgba(18,18,18,.28);overflow:hidden}
+.board .piece{position:absolute;height:auto;filter:drop-shadow(0 10px 10px rgba(18,18,18,.12))}
+.board .piece.drop{animation:drop .62s var(--ease-spring) both;animation-delay:var(--d,0ms)}
+@keyframes drop{from{opacity:0;transform:translateY(-28px) rotate(var(--r,-3deg)) scale(.94)}to{opacity:1;transform:none}}
+.board .stamp{position:absolute;right:16px;bottom:14px;font:500 12px/1.3 var(--mono);letter-spacing:.06em;color:var(--muted);text-align:right}
+.readout{border-top:2px solid var(--ink);padding-top:var(--s3)}
+.readout .when{font:500 12px/1.4 var(--mono);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--red-ink)}
+.readout h3{margin-top:var(--s1);font:600 italic clamp(30px,3vw,40px)/1.06 var(--serif);letter-spacing:-.02em}
+.readout .from{margin-top:var(--s2);font-size:15px;color:var(--muted)}
+.readout ul{list-style:none;margin:var(--s4) 0 0;padding:0}
+.readout li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.4}
+.readout li span:last-child{font:500 13px/1.4 var(--mono);color:var(--muted);white-space:nowrap}
+.readout .tally{margin-top:var(--s4);display:grid;grid-template-columns:1fr 1fr;gap:var(--s3)}
+.readout .tally b{display:block;font:600 40px/1 var(--serif)}
+.readout .tally span{font-size:14px;color:var(--muted);line-height:1.4}
+.rail-wrap{margin-top:var(--s6)}
+.rail-wrap h3{font:600 24px/1.15 var(--serif);letter-spacing:-.015em}
+.rail-wrap > p{margin-top:var(--s1);color:var(--ink-2);font-size:16px}
+.rail{position:relative;margin-top:var(--s4);display:grid;grid-template-columns:repeat(17,minmax(92px,1fr));gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px 2px 12px;scrollbar-width:thin}
+.rail::before{content:"";position:absolute;left:0;right:0;top:6px;height:3px;background:var(--ink);border-radius:2px;min-width:calc(17 * 102px)}
+.hang{scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px 4px 10px;border-radius:6px;transition:background .2s,opacity .3s}
+.hang .im{height:84px;display:flex;align-items:center;justify-content:center}
+.hang img{max-height:84px;max-width:84px;width:auto;height:auto}
+.hang .nm{font-size:12px;line-height:1.3;text-align:center;color:var(--ink-2);min-height:32px}
+.hang .dots{display:flex;gap:3px}
+.hang .dots i{width:7px;height:7px;border-radius:50%;background:var(--rule)}
+.hang .dots i.on{background:var(--ink)}
+.hang .dots i.now{background:var(--red)}
+.hang.in-look{background:var(--card)}
+.hang.idle{opacity:.55}
+
+/* fitting room */
+.fit{padding:var(--sec) 0}
+.fit .wrap{position:relative}
+.fit-head{text-align:center;max-width:44em;margin:0 auto var(--s6)}
+.fit-head p{font:500 italic clamp(22px,2.4vw,30px)/1.3 var(--serif);letter-spacing:-.01em}
+.dip{display:grid;grid-template-columns:1fr 1fr;max-width:980px;margin:0 auto;background:var(--card);border-radius:6px;box-shadow:0 24px 48px -28px rgba(18,18,18,.28);position:relative}
+.dip > div{position:relative;aspect-ratio:4/5}
+.dip .flat{border-right:1px dashed var(--rule)}
+.dip .flat img{position:absolute;height:auto;filter:drop-shadow(0 8px 8px rgba(18,18,18,.1))}
+.dip .on{display:flex;align-items:center;justify-content:center;clip-path:inset(0 100% 0 0);transition:clip-path 1.1s var(--ease-out)}
+.dip .on img{height:92%;width:auto}
+.fit.shown .dip .on{clip-path:inset(0 0 0 0)}
+.dip .lbl{position:absolute;left:16px;top:14px;font:500 12px/1 var(--mono);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--muted)}
+.fit .phone.side{position:absolute;right:-120px;top:34%;width:200px;transform:rotate(3deg);z-index:3}
+.fit-foot{max-width:980px;margin:var(--s6) auto 0;display:grid;grid-template-columns:1fr 1fr;gap:var(--s5)}
+.fit-foot p{color:var(--ink-2)}
+
+/* concierge */
+.conc{background:var(--card);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.conc .wrap{display:grid;grid-template-columns:4fr 7fr;gap:clamp(32px,5vw,88px);align-items:start}
+.conc h2{font:600 clamp(34px,3.8vw,52px)/1.05 var(--serif);letter-spacing:-.025em}
+.conc .intro{margin-top:var(--s4);color:var(--ink-2);max-width:28em}
+.conc .meta{margin-top:var(--s5);display:grid;grid-template-columns:auto 1fr;gap:10px 20px;font-size:15px}
+.conc .meta dt{font:500 12px/1.9 var(--mono);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--muted)}
+.conc .meta dd{margin:0}
+.cities{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.cities li{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s3);border-bottom:1px solid var(--rule);padding:clamp(10px,1.4vw,18px) 0}
+.cities .c{font:600 clamp(34px,5vw,72px)/1 var(--serif);letter-spacing:-.03em}
+.cities .c em{font-style:italic}
+.cities .x{font:500 13px/1.4 var(--mono);color:var(--muted);text-align:right}
+.conc .how{margin-top:var(--s4);font-size:15px;color:var(--muted)}
+
+/* index (more ways) */
+.index .wrap{display:grid;grid-template-columns:3fr 5fr;gap:clamp(32px,6vw,110px);align-items:start}
+.index .phone{max-width:300px;position:sticky;top:96px}
+.index h2{font:600 clamp(34px,3.8vw,52px)/1.05 var(--serif);letter-spacing:-.025em}
+.toc{list-style:none;margin:var(--s6) 0 0;padding:0}
+.toc li{display:grid;grid-template-columns:56px 1fr;gap:var(--s3);padding:var(--s4) 0;border-top:1px solid var(--ink)}
+.toc li:last-child{border-bottom:1px solid var(--ink)}
+.toc .pg{font:500 13px/2 var(--mono);color:var(--red-ink)}
+.toc h3{display:flex;align-items:baseline;gap:12px;font:600 clamp(24px,2.4vw,32px)/1.1 var(--serif);letter-spacing:-.02em}
+.toc h3::after{content:"";flex:1;border-bottom:2px dotted var(--rule);transform:translateY(-6px)}
+.toc p{margin-top:var(--s1);color:var(--ink-2);font-size:16px;max-width:34em}
+
+/* press */
+.press{background:var(--ink);color:var(--on-ink)}
+.press .bign{font:600 clamp(110px,19vw,280px)/.82 var(--serif);letter-spacing:-.05em}
+.press .bigl{display:flex;justify-content:space-between;gap:var(--s4);align-items:end;flex-wrap:wrap;margin-top:var(--s3);border-bottom:1px solid rgba(244,239,230,.3);padding-bottom:var(--s5)}
+.press .bigl p{font:500 italic clamp(22px,2.4vw,32px)/1.25 var(--serif);max-width:20em}
+.press .bigl small{font:500 13px/1.5 var(--mono);color:var(--on-ink-2);letter-spacing:.04em}
+.honors{list-style:none;margin:var(--s6) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.honors li{padding:var(--s4) var(--s4) var(--s4) 0;border-top:1px solid rgba(244,239,230,.3)}
+.honors li:nth-child(3n+2),.honors li:nth-child(3n+3){padding-left:var(--s4);border-left:1px solid rgba(244,239,230,.3)}
+.honors .o{font:500 12px/1.4 var(--mono);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--on-ink-2)}
+.honors .h{margin-top:var(--s1);font:600 24px/1.15 var(--serif);letter-spacing:-.015em}
+.honors .y{margin-top:6px;font-size:14px;color:var(--on-ink-2)}
+.outlets{margin-top:var(--s7);font:500 italic clamp(28px,4vw,56px)/1.2 var(--serif);letter-spacing:-.02em;color:var(--on-ink-2)}
+.outlets span{color:var(--on-ink);font-style:normal;font-weight:600}
+.partners{margin-top:var(--s6);display:grid;grid-template-columns:5fr 7fr;gap:var(--s5);border-top:1px solid rgba(244,239,230,.3);padding-top:var(--s5)}
+.partners h3{font:600 26px/1.15 var(--serif)}
+.partners p{color:var(--on-ink-2)}
+.partners p b{color:var(--on-ink);font-weight:600}
+.press a.more{display:inline-flex;align-items:center;gap:8px;margin-top:var(--s5);min-height:44px;font-weight:600;color:var(--on-ink)}
+
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:4fr 7fr;gap:clamp(32px,5vw,88px)}
+.faq h2{font:600 clamp(32px,3.4vw,46px)/1.06 var(--serif);letter-spacing:-.025em;position:sticky;top:96px}
+.faq details{border-top:1px solid var(--ink)}
+.faq details:last-child{border-bottom:1px solid var(--ink)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:var(--s3);padding:20px 0;min-height:44px;font:600 20px/1.3 var(--serif)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 26px/1 var(--sans);transition:transform .3s var(--ease-out)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 var(--s4);color:var(--ink-2);max-width:36em}
+
+/* goal + cta */
+.goal{text-align:center}
+.goal h2{font:600 clamp(44px,6vw,92px)/1 var(--serif);letter-spacing:-.03em;max-width:12em;margin:0 auto}
+.goal h2 em{font-style:italic}
+.goal .q{font:500 12px/1.4 var(--mono);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--muted)}
+.goal fieldset{border:0;margin:var(--s6) 0 0;padding:0;min-width:0}
+.goal legend{display:block;width:100%;padding:0 0 var(--s3)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:500 16px/1 var(--sans);cursor:pointer;transition:background .2s,color .2s,transform .15s}
+.chip:active{transform:scale(.98)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.goal .answer{margin:var(--s5) auto 0;max-width:30em;font:500 italic 22px/1.4 var(--serif);min-height:3em}
+.goal .ctas{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:var(--s4)}
+.goal .free{margin-top:var(--s3);font-size:15px;color:var(--muted)}
+
+/* footer */
+footer{background:var(--ink);color:var(--on-ink);padding:var(--s7) 0 var(--s5)}
+footer .mark{color:var(--on-ink);width:min(100%,560px)}
+footer .mark svg{width:100%;height:auto}
+.fcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s5);margin-top:var(--s6);border-top:1px solid rgba(244,239,230,.3);padding-top:var(--s5)}
+.fcols h2{font:500 12px/1.4 var(--mono);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--on-ink-2);margin-bottom:var(--s2)}
+.fcols ul{list-style:none;margin:0;padding:0}
+.fcols a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none;color:var(--on-ink)}
+.fcols a:hover{text-decoration:underline;text-underline-offset:4px}
+.legal{margin-top:var(--s6);display:flex;justify-content:space-between;gap:var(--s3);flex-wrap:wrap;font-size:13px;color:var(--on-ink-2)}
+
+/* tab bar */
+.tabbar{display:none}
+
+/* motion */
+html.motion [data-r]{opacity:0;transform:translateY(20px);transition:opacity var(--dur-2) var(--ease-out),transform var(--dur-2) var(--ease-out);transition-delay:var(--d,0ms)}
+html.motion [data-r].in{opacity:1;transform:none}
+html.motion [data-r=wipe]{transform:none;clip-path:inset(0 0 100% 0);transition:clip-path .9s var(--ease-out),opacity .3s}
+html.motion [data-r=wipe].in{clip-path:inset(0 0 0 0)}
+.mask{display:block;overflow:hidden;padding:.2em .14em .12em;margin:-.2em -.14em -.12em}
+.mask>span{display:block}
+html.js .cover .mask>span{transform:translateY(105%)}
+html.js .cover .fade{opacity:0;transform:translateY(16px)}
+html.js .cover .figure{opacity:0;transform:translateY(40px) scale(.97)}
+html.js .cover .masthead{opacity:0;transform:translateY(-10px)}
+html.ready .cover .mask>span{transform:none;transition:transform .8s var(--ease-out);transition-delay:var(--d,0ms)}
+html.ready .cover .fade{opacity:1;transform:none;transition:opacity .6s var(--ease-out),transform .6s var(--ease-out);transition-delay:var(--d,0ms)}
+html.ready .cover .figure{opacity:1;transform:none;transition:opacity .7s var(--ease-out),transform .9s var(--ease-spring);transition-delay:520ms}
+html.ready .cover .masthead{opacity:1;transform:none;transition:opacity .6s,transform .6s var(--ease-out)}
+.count{font-variant-numeric:tabular-nums}
+
+@media (prefers-reduced-motion:reduce){
+  html.motion [data-r],html.motion [data-r=wipe]{opacity:1!important;transform:none!important;clip-path:none!important;transition:opacity .2s!important}
+  html.js .cover .mask>span,html.js .cover .fade,html.js .cover .figure,html.js .cover .masthead{opacity:1!important;transform:none!important;transition:none!important}
+  .board .piece.drop{animation:fadeonly .2s both}
+  @keyframes fadeonly{from{opacity:0}to{opacity:1}}
+  .dip .on{clip-path:none!important;transition:none}
+}
+@media print{html.motion [data-r]{opacity:1!important;transform:none!important;clip-path:none!important}}
+
+/* ≤980 */
+@media (max-width:980px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .top nav,.top .acts{display:none}
+  .menu-btn{display:inline-flex;align-items:center}
+  .menu-panel{position:fixed;inset:64px 0 auto 0;background:var(--paper);border-bottom:1px solid var(--rule);padding:8px 16px 24px;z-index:49}
+  .menu-panel.open{display:block}
+  .menu-panel ul{list-style:none;margin:0;padding:0}
+  .menu-panel a{display:flex;align-items:center;min-height:52px;font:600 24px/1 var(--serif);text-decoration:none;border-bottom:1px solid var(--rule)}
+  .folio{font-size:12px}
+  .folio .f3{display:none}
+  .masthead{width:100%}
+  .cover-grid{grid-template-columns:minmax(0,1fr) minmax(0,44%);grid-template-rows:auto 1fr;gap:0 var(--s3);margin-top:-14vw;align-items:start}
+  .cover-left{display:contents}
+  .cover h1{grid-column:1;grid-row:1;padding-top:calc(14vw + 20px);position:relative;z-index:3}
+  .figure{grid-column:2;grid-row:1/3;width:100%;max-width:230px;justify-self:center}
+  .credit{display:none}
+  .cover .lede{grid-column:1;grid-row:2;margin-top:var(--s3);font-size:16px;line-height:1.5}
+  .cover .free{grid-column:1/-1;grid-row:3;margin-top:var(--s4)}
+  .cover-right{grid-column:1/-1;grid-row:4;padding-top:var(--s4);margin:0 -16px}
+  .cover .ctas{display:none}
+  .cover h1{font-size:clamp(38px,10.4vw,58px)}
+  .lines{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px 8px;scroll-padding-inline:16px}
+  .lines li{flex:0 0 72%;scroll-snap-align:start;background:var(--card);border-radius:8px;padding:0 16px;border:0!important}
+  .break{min-height:70vh}
+  .break .wrap{grid-template-columns:1fr;gap:0}
+  .break .num{font-size:120px}
+  .closet .wrap{grid-template-columns:1fr 1fr}
+  .closet .steps{grid-column:1/-1}
+  .closet .phone{max-width:240px;justify-self:end}
+  .week-head{flex-direction:column;align-items:start;margin-bottom:var(--s5)}
+  .days{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px;scroll-padding-inline:16px;border-left:0;border-right:0}
+  .day{flex:0 0 31%;scroll-snap-align:start}
+  .stage{grid-template-columns:1fr}
+  .rail{margin:var(--s4) -16px 0;padding-left:16px;padding-right:16px;scroll-padding-inline:16px}
+  .dip{grid-template-columns:1fr 1fr}.fit .phone.side{position:relative;right:auto;top:auto;grid-column:1/-1;margin:var(--s5) auto;width:200px;transform:none}
+  .fit-foot{grid-template-columns:1fr}
+  .conc .wrap,.index .wrap,.faq .wrap{grid-template-columns:1fr}
+  .index .phone{position:relative;top:0;max-width:220px}
+  .faq h2{position:static}
+  .honors{grid-template-columns:1fr 1fr}
+  .honors li,.honors li:nth-child(n){padding:var(--s3) var(--s3) var(--s3) 0;border-left:0}
+  .honors li:nth-child(2n){padding-left:var(--s3);border-left:1px solid rgba(244,239,230,.3)}
+  .partners{grid-template-columns:1fr}
+  .fcols{grid-template-columns:1fr 1fr}
+  footer{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
+  .tabbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto;z-index:60;background:var(--ink);color:var(--paper);border-radius:22px;padding:8px;gap:4px;align-items:center;box-shadow:0 16px 40px -12px rgba(0,0,0,.45)}
+  html.js .tabbar{transform:translateY(calc(100% + 40px))}
+  html.js .tabbar>*{opacity:0}
+  html.js .tabbar.in{transform:none;transition:transform .7s var(--ease-spring)}
+  html.js .tabbar.in>*{opacity:1;transition:opacity .4s;transition-delay:calc(var(--i) * 60ms + 200ms)}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:48px;min-width:48px;text-decoration:none;color:var(--paper);border-radius:14px;position:relative;font:500 12px/1 var(--sans);flex:1}
+  .tabbar .mono-a{flex:0 0 48px;color:var(--paper)}
+  .tabbar .mono-a svg{width:22px;height:auto}
+  .tabbar svg.ic{width:20px;height:20px}
+  .tabbar a.on{background:rgba(255,255,255,.1)}
+  .tabbar a.on::before{content:"";position:absolute;top:5px;right:calc(50% - 16px);width:6px;height:6px;border-radius:50%;background:#E5483F;animation:dot .4s var(--ease-spring)}
+  @keyframes dot{from{transform:scale(0)}to{transform:scale(1)}}
+  .tabbar .cta{flex:0 0 auto;background:var(--paper);color:var(--ink);border-radius:14px;padding:0 16px;font:600 15px/1 var(--sans);flex-direction:row;white-space:nowrap}
+}
+@media (max-width:560px){
+  .folio .f2{display:none}
+  .closet .wrap{grid-template-columns:1fr}
+  .closet .phone{justify-self:center;max-width:220px}
+  .fact .n{font-size:96px}
+  .board{aspect-ratio:4/3}
+  .readout .tally b{font-size:32px}
+  .cities .c{font-size:34px}
+  .honors{grid-template-columns:1fr}
+  .honors li:nth-child(2n){padding-left:0;border-left:0}
+  .fcols{grid-template-columns:1fr 1fr;gap:var(--s4)}
+  .week-head,.fit-head{margin-bottom:var(--s5)}
+  .tabbar .cta .w{display:none}
+}
+@media (max-width:400px){.tabbar a .t{font-size:12px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="brand-logo" viewBox="0 0 590 250"><path fill="currentColor" d="M55 0L0 250H45L51.75 212.5H108.25L115 250H160L105 0H55ZM58.95 172.5L79.2 60H80.8L101.05 172.5H58.95Z"/><path fill="currentColor" d="M545 250H590L535 0H485L430 250H475L481.75 212.5H538.25L545 250ZM488.95 172.5L509.2 60H510.8L531.05 172.5H488.95Z"/><path fill="currentColor" d="M442.5 47.5V0H292.5V47.5H345V250H390V47.5H442.5Z"/><path fill="currentColor" d="M232.5 0H187.5V202.5V250H232.5H312.5V202.5H232.5V0Z"/></symbol>
+  <symbol id="brand-a" viewBox="0 0 160 250"><path fill="currentColor" d="M55 0L0 250H45L51.75 212.5H108.25L115 250H160L105 0H55ZM58.95 172.5L79.2 60H80.8L101.05 172.5H58.95Z"/></symbol>
+  <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.37 12.6c-.02-2.13 1.74-3.15 1.82-3.2-1-1.45-2.53-1.65-3.08-1.67-1.31-.13-2.56.77-3.22.77-.67 0-1.69-.75-2.78-.73-1.43.02-2.75.83-3.48 2.11-1.49 2.58-.38 6.39 1.07 8.48.71 1.02 1.55 2.17 2.65 2.13 1.07-.04 1.47-.69 2.76-.69 1.28 0 1.65.69 2.77.67 1.15-.02 1.87-1.04 2.57-2.07.81-1.18 1.14-2.33 1.16-2.39-.03-.01-2.22-.85-2.24-3.4zM14.27 6.37c.59-.71.98-1.7.87-2.69-.84.03-1.86.56-2.47 1.27-.54.63-1.02 1.63-.89 2.6.94.07 1.9-.48 2.49-1.18z"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#main" aria-label="Alta, back to top"><svg viewBox="0 0 590 250" aria-hidden="true"><use href="#brand-logo"/></svg></a>
+    <nav aria-label="Primary"><ul>
+      <li><a href="#closet">The closet</a></li>
+      <li><a href="#week">Your week</a></li>
+      <li><a href="#fitting">Try it on</a></li>
+      <li><a href="#concierge">Concierge</a></li>
+      <li><a href="#press">Press</a></li>
+    </ul></nav>
+    <div class="acts">
+      <a class="btn btn-line" href="https://www.altadaily.com/login">Sign in</a>
+      <a class="btn btn-ink" href="https://apps.apple.com/app/alta/id6481705400"><svg aria-hidden="true"><use href="#apple"/></svg>Get the app</a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+  <div class="menu-panel" id="menu">
+    <nav aria-label="Menu"><ul>
+      <li><a href="#closet">The closet</a></li>
+      <li><a href="#week">Your week</a></li>
+      <li><a href="#fitting">Try it on</a></li>
+      <li><a href="#concierge">Closet Concierge</a></li>
+      <li><a href="#press">Press</a></li>
+      <li><a href="https://www.altadaily.com/login">Sign in</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<section class="cover" aria-labelledby="h1">
+  <div class="wrap">
+    <aside class="folio fade" aria-label="Issue details">
+      <span class="f1">The Daily Edition&nbsp;·&nbsp;<time id="today" datetime="">Today</time></span>
+      <span class="f2">TIME Best Inventions 2025</span>
+      <span class="f3">Free on iPhone · Made in NYC</span>
+    </aside>
+    <div class="masthead" role="img" aria-label="Alta"><svg viewBox="0 0 590 250" aria-hidden="true"><use href="#brand-logo"/></svg></div>
+    <div class="cover-grid">
+      <div class="cover-left">
+        <h1 id="h1"><span class="mask"><span style="--d:120ms">Dress with</span></span><span class="mask"><span style="--d:220ms"><em>confidence.</em></span></span></h1>
+        <p class="lede fade" style="--d:420ms">Your personal AI stylist and digital closet for date nights, interviews, trips and every Tuesday in between — built around the clothes you already own.</p>
+        <div class="ctas fade" style="--d:520ms">
+          <a class="btn btn-ink" href="https://apps.apple.com/app/alta/id6481705400"><svg aria-hidden="true"><use href="#apple"/></svg>Download on the App Store</a>
+          <a class="btn btn-line" href="https://www.altadaily.com/login">Sign in</a>
+        </div>
+        <p class="free fade" style="--d:600ms">Alta is free to use.</p>
+      </div>
+      <figure class="figure">
+        <picture><source srcset="img/avatar.webp" type="image/webp"><img src="img/avatar.png" width="392" height="1228" alt="An Alta avatar wearing a black blazer, rust sweater, olive trousers and black pumps, with a hobo bag on one shoulder and round sunglasses." fetchpriority="high"></picture>
+        <figcaption class="credit fade" style="--d:800ms"><b>On the cover:</b> blazer, sweater, trousers, pumps, bag and sunglasses — all from her own closet, styled by Alta.</figcaption>
+      </figure>
+      <div class="cover-right">
+        <ul class="lines">
+          <li class="fade" style="--d:500ms"><a href="#closet"><span class="k">Snap it. <em>Studio it.</em></span><span class="d">Your whole wardrobe, photographed and organized.</span></a></li>
+          <li class="fade" style="--d:580ms"><a href="#week"><span class="k">Seven days, <em>one closet</em></span><span class="d">A week of outfits from what you already own.</span></a></li>
+          <li class="fade" style="--d:660ms"><a href="#fitting"><span class="k">Try it on <em>you</em> first</span><span class="d">The virtual dressing room, on an avatar of you.</span></a></li>
+          <li class="fade" style="--d:740ms"><a href="#press"><span class="k big">100M+</span><span class="d">outfits generated. Why TIME, Vogue and the CFDA took notice.</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="break dark" aria-labelledby="ch1">
+  <div class="wrap">
+    <span class="num" aria-hidden="true">I</span>
+    <div>
+      <h2 id="ch1" data-r>Snap a photo. <em>Get a studio shot.</em></h2>
+      <p class="sub" data-r style="--d:120ms">Your entire wardrobe, organized instantly — no backdrop, no ring light, no afternoon lost to cataloguing.</p>
+    </div>
+  </div>
+</div>
+
+<section class="sec closet" id="closet" aria-labelledby="closet-h">
+  <h2 id="closet-h" class="vh">The digital closet</h2>
+  <div class="wrap">
+    <div class="fact" data-r>
+      <p class="n"><span class="count" data-to="20" data-suffix="M+">20M+</span></p>
+      <p class="l">closet items added to Alta so far, each turned into a clean, studio-quality image.</p>
+    </div>
+    <figure class="phone" style="margin:0" data-r="wipe">
+      <video data-src="https://d3ruaw5hnzbbwj.cloudfront.net/landing/Prettify.mp4" poster="img/poster-closet.jpg" muted loop playsinline preload="none" aria-label="Screen recording: adding photos to the Alta closet and turning them into studio images."></video>
+      <figcaption>Prettify</figcaption>
+    </figure>
+    <ol class="steps">
+      <li data-r style="--d:60ms"><span class="i">01</span><div><h3>Snap a photo</h3><p>Shoot a piece on the bed, the floor, the hanger. Alta turns it into a studio-quality image.</p></div></li>
+      <li data-r style="--d:140ms"><span class="i">02</span><div><h3>Forward a receipt</h3><p>New purchases can be added from links or by forwarding your email receipts.</p></div></li>
+      <li data-r style="--d:220ms"><span class="i">03</span><div><h3>Connect your calendar</h3><p>Read-only. Alta spots the events that need an outfit and suggests a dress code.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<div class="break dark" aria-labelledby="ch2">
+  <div class="wrap">
+    <span class="num" aria-hidden="true">II</span>
+    <div>
+      <h2 id="ch2" data-r>Seven days, <em>built from what you own.</em></h2>
+      <p class="sub" data-r style="--d:120ms">Personalized outfits for each day, planned in advance and logged to a style calendar.</p>
+    </div>
+  </div>
+</div>
+
+<section class="sec week" id="week" aria-labelledby="week-h">
+  <div class="wrap">
+    <div class="week-head">
+      <h2 id="week-h" data-r>Your week, dressed from one closet.</h2>
+      <p data-r style="--d:100ms">A sample week from Alta's demo closet: 17 pieces, seven occasions. Pick a day and the look lands on the board.</p>
+    </div>
+    <div class="days" role="tablist" aria-label="Days this week" id="days"></div>
+    <div class="stage">
+      <div class="board" id="board" role="tabpanel" aria-live="polite">
+        <span class="stamp" id="stamp"></span>
+      </div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+    <div class="rail-wrap">
+      <h3>The rail</h3>
+      <p>Every piece in the closet, with a dot for each day it's worn this week.</p>
+      <div class="rail" id="rail" aria-label="Closet pieces" tabindex="0"></div>
+    </div>
+  </div>
+</section>
+
+<div class="break dark" aria-labelledby="ch3">
+  <div class="wrap">
+    <span class="num" aria-hidden="true">III</span>
+    <div>
+      <h2 id="ch3" data-r>Try it on <em>before you wear it.</em></h2>
+      <p class="sub" data-r style="--d:120ms">Every outfit, on a virtual avatar of you.</p>
+    </div>
+  </div>
+</div>
+
+<section class="fit" id="fitting" aria-labelledby="fit-h">
+  <div class="wrap">
+    <div class="fit-head">
+      <h2 id="fit-h" class="vh">The virtual dressing room</h2>
+      <p data-r>Lay the pieces out, tap Create Avatar, and see the whole look on a body shaped like yours.</p>
+    </div>
+    <div class="dip">
+      <div class="flat" aria-hidden="true">
+        <span class="lbl">The pieces</span>
+        <img src="img/black-blazer.webp" alt="" style="left:6%;top:10%;width:42%">
+        <img src="img/rust-sweater.webp" alt="" style="left:52%;top:9%;width:36%">
+        <img src="img/sunglasses.webp" alt="" style="left:55%;top:41%;width:28%">
+        <img src="img/olive-trousers.webp" alt="" style="left:12%;top:47%;width:24%">
+        <img src="img/black-pumps.webp" alt="" style="left:40%;top:60%;width:28%">
+        <img src="img/hobo-bag.webp" alt="" style="left:72%;top:52%;width:20%">
+      </div>
+      <div class="on" aria-hidden="true">
+        <span class="lbl">On you</span>
+        <img src="img/avatar.webp" alt="">
+      </div>
+      <figure class="phone side" style="margin:0" data-r>
+      <video data-src="https://d3ruaw5hnzbbwj.cloudfront.net/landing/DressingRoom.mp4" poster="img/poster-dressing.jpg" muted loop playsinline preload="none" aria-label="Screen recording: generating an avatar wearing a suggested outfit in Alta."></video>
+      <figcaption>Dressing room</figcaption>
+    </figure>
+    </div>
+    <p class="vh">Left: a flat-lay of a black blazer, rust sweater, sunglasses, olive trousers, black pumps and a hobo bag. Right: the same outfit on an Alta avatar.</p>
+
+    <div class="fit-foot">
+      <p data-r>Plan days in advance and log your favorites to a style calendar. Swap one piece and regenerate — the avatar changes with it.</p>
+      <p data-r style="--d:100ms">Shopping? Try pieces from Alta's partner brands on the same avatar before you buy, and keep a wishlist that tells you when prices drop.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec conc" id="concierge" aria-labelledby="conc-h">
+  <div class="wrap">
+    <div>
+      <h2 id="conc-h" data-r>Or have someone <em class="serif" style="font-style:italic">catalogue it for you.</em></h2>
+      <p class="intro" data-r style="--d:100ms">Alta Closet Concierge, in collaboration with Marie Kondo and her team at KonMari International. A certified concierge tidies your closet using the KonMari method and photographs the pieces that spark joy straight into Alta.</p>
+      <dl class="meta" data-r style="--d:160ms">
+        <dt>Session</dt><dd>3 hours for your first appointment</dd>
+        <dt>Pieces</dt><dd>Around 150 catalogued</dd>
+        <dt>Brings</dt><dd>An over-the-door hook and a ring light</dd>
+        <dt>Book</dt><dd>In the app: Closet → Collection → Concierge</dd>
+      </dl>
+    </div>
+    <div>
+      <ul class="cities" aria-label="Cities where Closet Concierge is available">
+        <li data-r><span class="c">New York</span><span class="x">Manhattan<br>&amp; Brooklyn</span></li>
+        <li data-r style="--d:60ms"><span class="c"><em>Washington</em></span><span class="x">DC</span></li>
+        <li data-r style="--d:120ms"><span class="c">Miami</span><span class="x">FL</span></li>
+        <li data-r style="--d:180ms"><span class="c"><em>Los</em> Angeles</span><span class="x">CA</span></li>
+        <li data-r style="--d:240ms"><span class="c">Denver</span><span class="x">CO</span></li>
+        <li data-r style="--d:300ms"><span class="c"><em>San Francisco</em> Bay Area</span><span class="x">CA</span></li>
+      </ul>
+      <p class="how" data-r>Concierges are trained and certified by KonMari International. Booking for someone else? Say so in the form — it makes a good gift.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec index" id="more" aria-labelledby="more-h">
+  <div class="wrap">
+    <figure class="phone" style="margin:0" data-r="wipe">
+      <video data-src="https://d3ruaw5hnzbbwj.cloudfront.net/landing/LandingPageHero.mp4" poster="img/poster-stylist.jpg" muted loop playsinline preload="none" aria-label="Screen recording: asking Alta for a professional look and getting outfit suggestions."></video>
+      <figcaption>How can I style you?</figcaption>
+    </figure>
+    <div>
+      <h2 id="more-h" data-r>Also in this issue.</h2>
+      <ol class="toc">
+        <li data-r><span class="pg">p. 04</span><div><h3>Daily outfits</h3><p>Personalized recommendations every morning, based on your closet and the weather.</p></div></li>
+        <li data-r style="--d:60ms"><span class="pg">p. 05</span><div><h3>Ask your stylist</h3><p>Type what you need — "I want to look professional and stylish" — and get looks from Closet mode.</p></div></li>
+        <li data-r style="--d:120ms"><span class="pg">p. 06</span><div><h3>Plan trips</h3><p>Packing lists and outfits for every day you're away.</p></div></li>
+        <li data-r style="--d:180ms"><span class="pg">p. 07</span><div><h3>Wishlist</h3><p>Keep track of pieces you want and get notified when prices drop.</p></div></li>
+        <li data-r style="--d:240ms"><span class="pg">p. 08</span><div><h3>Get inspired</h3><p>Browse looks from the Alta community.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec press dark" id="press" aria-labelledby="press-h">
+  <div class="wrap">
+    <h2 id="press-h" class="vh">Press and recognition</h2>
+    <p class="bign" data-r><span class="count" data-to="100" data-suffix="M+">100M+</span></p>
+    <div class="bigl">
+      <p data-r>outfits generated — and the fashion world has been taking notes.</p>
+      <small data-r>Partner of the CFDA · Made with love in NYC</small>
+    </div>
+    <ul class="honors">
+      <li data-r><p class="o">TIME</p><p class="h">Best Inventions of 2025</p><p class="y">October 2025</p></li>
+      <li data-r style="--d:60ms"><p class="o">Vogue Business</p><p class="h">100 Innovators</p><p class="y">Recognition</p></li>
+      <li data-r style="--d:120ms"><p class="o">CFDA</p><p class="h">Official partner</p><p class="y">Since April 2025</p></li>
+      <li data-r><p class="o">Fast Company</p><p class="h">Next Big Things in Tech</p><p class="y">October 2025</p></li>
+      <li data-r style="--d:60ms"><p class="o">Apple</p><p class="h">Featured at WWDC</p><p class="y">June 2026</p></li>
+      <li data-r style="--d:120ms"><p class="o">Cannes Lions</p><p class="h">Creative Data shortlist</p><p class="y">June 2026</p></li>
+    </ul>
+    <p class="outlets" data-r>As featured in <span>Vogue</span>, <span>ELLE</span>, <span>Fortune</span>, <span>Forbes</span>, <span>TIME</span>, <span>Good Morning America</span>, <span>TechCrunch</span> and <span>WWD</span>.</p>
+    <div class="partners">
+      <h3 data-r>Styling inside the brands you shop.</h3>
+      <div data-r style="--d:100ms">
+        <p>Alta powers AI styling for <b>Rent the Runway</b>, which reported a 35% increase in engagement after integrating it, and works with <b>Gap</b>, <b>e.l.f. Cosmetics</b>, <b>Public School</b> and <b>Poshmark</b>.</p>
+        <a class="more link" href="https://www.altadaily.com/blog/press">Read the press archive <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <h2 id="faq-h">Closet Concierge, answered.</h2>
+    <div>
+      <details data-r><summary>How do I book a concierge appointment?</summary><p>Inquire on the Closet tab in the Alta app (Collection → Concierge), then enter your address, entry instructions and the time slots that work for you. Closet Concierge is live in NYC (Manhattan and Brooklyn), DC, Miami, LA, Denver and the San Francisco Bay Area. Every concierge is trained and certified by KonMari International.</p></details>
+      <details data-r><summary>What can I expect during the appointment? Do I have to be there?</summary><p>You can make the session collaborative. It includes a tidying and decluttering lesson from your Closet Concierge, who organizes your closet using the KonMari method and photographs the clothing, shoes and accessories that spark joy for you.</p></details>
+      <details data-r><summary>How do I know my appointment is confirmed?</summary><p>Alta sends a Google Calendar invite to confirm and connects you with your concierge by email.</p></details>
+      <details data-r><summary>What does closet cataloguing mean?</summary><p>Your concierge takes smartphone photos of the pieces you select and uploads them to Alta for you. They bring an over-the-door hook and a ring light.</p></details>
+      <details data-r><summary>How long does it take?</summary><p>Your first appointment is 3 hours, at a special rate for Alta members, and catalogues around 150 pieces. It includes the session, the photo upload, help coordinating from the Alta concierge team and a review of your digital closet afterward. Have your concierge focus on vintage and older pieces, since recent purchases can be added from links or by forwarding email receipts.</p></details>
+      <details data-r><summary>What happens after the appointment?</summary><p>Your concierge uploads your closet photos for you, and Alta&#x27;s AI turns them into a digital closet.</p></details>
+      <details data-r><summary>Can I gift a concierge session?</summary><p>Yes. In the booking form, say the appointment is for someone else and add their contact information.</p></details>
+      <details data-r><summary>What is your cancellation policy?</summary><p>Cancellations within 24 hours of the appointment forfeit the appointment cost.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec goal" id="start" aria-labelledby="goal-h">
+  <div class="wrap">
+    <h2 id="goal-h" data-r>Your best outfits are <em>ahead of you.</em></h2>
+    <fieldset>
+      <legend class="q">What's your style goal?</legend>
+      <div class="chips" id="chips">
+        <button class="chip" type="button" aria-pressed="false" data-a="Alta plans the week ahead from your closet, your calendar and the weather.">Plan my outfits better</button>
+        <button class="chip" type="button" aria-pressed="false" data-a="Tell your stylist “I want to look professional” and get looks built from what you own.">Look professional at work</button>
+        <button class="chip" type="button" aria-pressed="false" data-a="Try pieces from partner brands on your avatar, and get price-drop alerts on your wishlist.">Expand my wardrobe</button>
+        <button class="chip" type="button" aria-pressed="false" data-a="Browse looks from the community and let your personal AI learn your taste over time.">Evolve my style</button>
+        <button class="chip" type="button" aria-pressed="false" data-a="New combinations from the pieces you forgot you had — every morning.">Wear my clothes more</button>
+      </div>
+    </fieldset>
+    <p class="answer" id="answer" aria-live="polite">Join the world's most stylish people who dress with confidence every day.</p>
+    <div class="ctas">
+      <a class="btn btn-ink" href="https://apps.apple.com/app/alta/id6481705400"><svg aria-hidden="true"><use href="#apple"/></svg>Download on the App Store</a>
+      <a class="btn btn-line" href="https://www.altadaily.com/login">Sign in on the web</a>
+    </div>
+    <p class="free">Alta is free to use.</p>
+  </div>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <div class="mark" role="img" aria-label="Alta"><svg viewBox="0 0 590 250" aria-hidden="true"><use href="#brand-logo"/></svg></div>
+    <div class="fcols">
+      <div><h2>App</h2><ul><li><a href="https://apps.apple.com/app/alta/id6481705400">App Store</a></li><li><a href="https://www.altadaily.com/login">Sign in</a></li><li><a href="https://www.altadaily.com/faq">Closet Concierge</a></li></ul></div>
+      <div><h2>Company</h2><ul><li><a href="https://www.altadaily.com/blog/press">Press</a></li><li><a href="https://www.altadaily.com/blog">Blog</a></li><li><a href="https://www.altadaily.com/jobs">Jobs</a></li></ul></div>
+      <div><h2>Follow</h2><ul><li><a href="https://www.instagram.com/alta/">Instagram</a></li><li><a href="https://www.tiktok.com/@altadaily">TikTok</a></li></ul></div>
+      <div><h2>Legal</h2><ul><li><a href="https://www.altadaily.com/privacy">Privacy policy</a></li><li><a href="https://www.altadaily.com/terms-conditions">Terms of Service</a></li><li><a href="mailto:legal@altadaily.com">legal@altadaily.com</a></li></ul></div>
+    </div>
+    <div class="legal"><span>Made with love in NYC</span><span>© <span id="yr">2026</span> Flagship AI, Inc. dba Alta Daily</span></div>
+  </div>
+</footer>
+
+<nav class="tabbar" id="tabbar" aria-label="Quick actions">
+  <a class="mono-a" href="#main" style="--i:0" aria-label="Back to top"><svg viewBox="0 0 160 250" aria-hidden="true"><use href="#brand-a"/></svg></a>
+  <a href="#closet" data-spy="closet" style="--i:1"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 5a2 2 0 1 1 2 2c-1 0-2 .6-2 1.6V9l8.4 5.6c.9.6.5 2-.6 2H4.2c-1.1 0-1.5-1.4-.6-2L12 9"/></svg><span class="t">Closet</span></a>
+  <a href="#week" data-spy="week" style="--i:2"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="t">Week</span></a>
+  <a href="#fitting" data-spy="fitting" style="--i:3"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="6" r="3"/><path d="M6 21v-5a6 6 0 0 1 12 0v5"/></svg><span class="t">Try on</span></a>
+  <a class="cta" href="https://apps.apple.com/app/alta/id6481705400" style="--i:4">Get <span class="w">&nbsp;the&nbsp;</span>app</a>
+</nav>
+
+<script>
+(()=>{
+const R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// dates (New York)
+const tz='America/New_York';
+const nyNow=()=>{const p=new Intl.DateTimeFormat('en-US',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const g=t=>+p.find(x=>x.type===t).value;return new Date(Date.UTC(g('year'),g('month')-1,g('day'),12))};
+const today=nyNow();
+const t=$('#today');t.textContent=today.toLocaleDateString('en-US',{timeZone:'UTC',weekday:'long',month:'long',day:'numeric'});t.setAttribute('datetime',today.toISOString().slice(0,10));
+$('#yr').textContent=today.getUTCFullYear();
+
+// menu
+const mb=$('.menu-btn'),mp=$('#menu');
+const closeMenu=(f)=>{mp.classList.remove('open');mb.setAttribute('aria-expanded','false');if(f)mb.focus()};
+mb.addEventListener('click',()=>{const o=!mp.classList.contains('open');mp.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);if(o)mp.querySelector('a').focus()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mp.classList.contains('open'))closeMenu(true)});
+mp.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>closeMenu(false)));
+
+// week data
+const N={'black-blazer':'Black blazer','rust-sweater':'Rust sweater','olive-trousers':'Olive trousers','black-pumps':'Black pumps','hobo-bag':'Hobo bag','sunglasses':'Round sunglasses','brown-blazer':'Brown blazer','silk-shirt':'Silk shirt','black-trousers':'Black trousers','buckle-flats':'Buckle flats','necklace':'Layered necklace','drop-earrings':'Drop earrings','denim-shirt':'Denim shirt','duffle-coat':'Duffle coat','wide-jeans':'Wide-leg jeans','red-flats':'Red flats','hoops':'Gold hoops'};
+const A={"black-blazer":1.098,"black-pumps":1.024,"black-trousers":.538,"brown-blazer":.887,"buckle-flats":.705,"denim-shirt":.912,"drop-earrings":1.646,"duffle-coat":.643,"hobo-bag":.538,"hoops":.875,"necklace":.85,"olive-trousers":.562,"red-flats":.755,"rust-sweater":.922,"silk-shirt":1.026,"sunglasses":2.378,"wide-jeans":.607};
+const L=[
+ {oc:'Office',name:'Office Comfort',app:true,p:[['black-blazer',6,6,40],['rust-sweater',40,5,38],['sunglasses',70,12,12],['olive-trousers',12,50,46],['black-pumps',38,62,28],['hobo-bag',68,40,46]]},
+ {oc:'Interview',name:'Refined Workspace',app:true,p:[['brown-blazer',6,5,42],['silk-shirt',38,5,40],['necklace',74,6,20],['drop-earrings',73,32,11],['black-trousers',14,50,46],['buckle-flats',44,58,34]]},
+ {oc:'Gallery opening',name:'Downtown Design',app:true,p:[['denim-shirt',5,6,38],['duffle-coat',36,4,48],['hoops',68,8,22],['red-flats',22,56,34],['wide-jeans',54,48,48]]},
+ {oc:'Date night',name:'After Eight',p:[['silk-shirt',10,6,42],['necklace',50,8,20],['drop-earrings',68,12,11],['black-trousers',22,50,46],['black-pumps',54,58,30]]},
+ {oc:'Weekend away',name:'Carry-On Only',p:[['duffle-coat',4,4,48],['rust-sweater',30,6,36],['sunglasses',62,8,11],['wide-jeans',12,52,46],['red-flats',40,60,32],['hobo-bag',68,30,48]]},
+ {oc:'Brunch',name:'Late Start',p:[['denim-shirt',8,6,40],['hoops',44,8,20],['sunglasses',62,12,11],['olive-trousers',26,50,46],['buckle-flats',56,56,34]]},
+ {oc:'Sunday reset',name:'Easy Sunday',p:[['brown-blazer',6,5,42],['rust-sweater',38,6,36],['hoops',70,8,20],['wide-jeans',16,50,46],['buckle-flats',50,58,34]]}
+];
+const days=$('#days'),board=$('#board'),ro=$('#readout'),rail=$('#rail'),stamp=$('#stamp');
+const dayDate=i=>new Date(today.getTime()+i*864e5);
+const fmt=(d,o)=>d.toLocaleDateString('en-US',Object.assign({timeZone:'UTC'},o));
+L.forEach((l,i)=>{const d=dayDate(i);const b=document.createElement('button');b.className='day';b.type='button';b.setAttribute('role','tab');b.id='day-'+i;b.setAttribute('aria-controls','board');b.setAttribute('aria-selected','false');b.tabIndex=-1;
+ b.innerHTML=`<span class="dw">${i===0?'Today':fmt(d,{weekday:'short'})}</span><span class="dd">${fmt(d,{day:'numeric'})}</span><span class="oc">${l.oc}</span>`;days.appendChild(b)});
+const items=Object.keys(N);
+const wear={};items.forEach(k=>wear[k]=L.map(l=>l.p.some(p=>p[0]===k)));
+items.forEach(k=>{const h=document.createElement('div');h.className='hang';h.dataset.k=k;const n=wear[k].filter(Boolean).length;
+ h.innerHTML=`<div class="im"><img src="img/${k}.webp" alt="" loading="lazy" width="84" height="84"></div><span class="nm">${N[k]}</span><span class="dots" role="img" aria-label="Worn ${n} ${n===1?'day':'days'} this week">${wear[k].map(w=>`<i class="${w?'on':''}"></i>`).join('')}</span>`;rail.appendChild(h)});
+let cur=-1;
+function roHTML(i){const l=L[i],d=dayDate(i);const reused=l.p.filter(([k])=>wear[k].filter(Boolean).length>1).length;
+ return `<p class="when">${i===0?'Today':fmt(d,{weekday:'long'})} · ${fmt(d,{month:'long',day:'numeric'})} · ${l.oc}</p><h3>${l.name}</h3><p class="from">${l.p.length} pieces, all from the closet below.</p><ul>${l.p.map(([k])=>`<li><span>${N[k]}</span><span>${wear[k].filter(Boolean).length}× this week</span></li>`).join('')}</ul><div class="tally"><div><b>${reused}</b><span>pieces worn again this week</span></div><div><b>0</b><span>new purchases needed</span></div></div>`}
+function pick(i,focus){
+ if(i===cur)return;cur=i;const l=L[i];
+ $$('.day').forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});
+ if(focus)$('#day-'+i).focus();
+ board.setAttribute('aria-labelledby','day-'+i);
+ board.querySelectorAll('.piece').forEach(p=>p.remove());
+ l.p.forEach(([k,x,y,h],n)=>{const im=document.createElement('img');im.className='piece'+(R?'':' drop');im.src='img/'+k+'.webp';im.alt=N[k];im.decoding='async';
+  im.style.cssText=`left:${x}%;top:${y}%;width:${(h*.75*A[k]).toFixed(2)}%;--d:${n*70}ms;--r:${n%2?3:-3}deg`;board.appendChild(im)});
+ stamp.textContent=l.app?'Look from the Alta app':'Sample look';
+ ro.innerHTML=roHTML(i);
+ $$('.hang').forEach(h=>{const k=h.dataset.k,on=l.p.some(p=>p[0]===k);h.classList.toggle('in-look',on);h.classList.toggle('idle',!on);h.querySelectorAll('.dots i').forEach((dot,j)=>dot.classList.toggle('now',j===i&&on))});
+}
+days.addEventListener('click',e=>{const b=e.target.closest('.day');if(b)pick(+b.id.slice(4))});
+days.addEventListener('keydown',e=>{let n=cur;if(e.key==='ArrowRight')n=(cur+1)%7;else if(e.key==='ArrowLeft')n=(cur+6)%7;else if(e.key==='Home')n=0;else if(e.key==='End')n=6;else return;e.preventDefault();pick(n,true)});
+pick(0);
+// reserve readout height (tallest state)
+function safeMeasure(){const w=ro.getBoundingClientRect().width;const tmp=document.createElement('div');tmp.className='readout';tmp.style.cssText='position:absolute;visibility:hidden;left:-9999px;top:0;width:'+w+'px';document.body.appendChild(tmp);let mx=0;L.forEach((l,i)=>{tmp.innerHTML=roHTML(i);mx=Math.max(mx,Math.ceil(tmp.getBoundingClientRect().height))});tmp.remove();ro.style.minHeight=mx+'px'}
+safeMeasure();document.fonts&&document.fonts.addEventListener&&document.fonts.addEventListener('loadingdone',safeMeasure);
+addEventListener('load',safeMeasure);document.fonts&&document.fonts.ready.then(safeMeasure);addEventListener('resize',()=>{clearTimeout(window.__m);window.__m=setTimeout(safeMeasure,200)});
+
+// goals
+$('#chips').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;$$('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));$('#answer').textContent=c.dataset.a});
+
+// videos
+const vids=$$('video[data-src]');
+vids.forEach(v=>{if(R){v.controls=true;v.preload='none';v.src=v.dataset.src}});
+
+// scroll engine
+const rs=$$('[data-r]');const cs=$$('.count');const tb=$('#tabbar'),top=$('#top');const spy=$$('[data-spy]');const fit=$('#fitting');
+document.documentElement.classList.add('motion');
+const countUp=el=>{if(el.dataset.done)return;el.dataset.done=1;const to=+el.dataset.to,suf=el.dataset.suffix||'';if(R){el.textContent=to+suf;return}const t0=performance.now();const step=n=>{const k=Math.min(1,(n-t0)/900),e=1-Math.pow(1-k,3);el.textContent=Math.round(to*e)+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+let ticking=false;
+function onScroll(){ticking=false;const vh=innerHeight;
+ top.classList.toggle('scrolled',scrollY>Math.min(420,vh*.45));
+ rs.forEach(el=>{if(el.classList.contains('in'))return;const r=el.getBoundingClientRect();if(r.top<vh*.88)el.classList.add('in')});
+ cs.forEach(el=>{const r=el.getBoundingClientRect();if(r.top<vh*.9)countUp(el)});
+ if(fit.getBoundingClientRect().top<vh*.6)fit.classList.add('shown');
+ vids.forEach(v=>{if(R)return;const r=v.getBoundingClientRect();const vis=r.bottom>0&&r.top<vh;if(vis){if(!v.src)v.src=v.dataset.src;if(v.paused)v.play().catch(()=>{})}else if(!v.paused)v.pause()});
+ let act=null;spy.forEach(a=>{const s=document.getElementById(a.dataset.spy);const r=s.getBoundingClientRect();if(r.top<vh*.4&&r.bottom>vh*.4)act=a});
+ spy.forEach(a=>{const on=a===act;a.classList.toggle('on',on);on?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current')});
+}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+addEventListener('resize',onScroll);onScroll();
+
+// load sequence
+let readyDone=false;const go=()=>{if(readyDone)return;readyDone=true;document.documentElement.classList.add('ready');setTimeout(()=>tb.classList.add('in'),R?0:900)};
+if(R){go()}else{Promise.all([new Promise(r=>document.readyState==='complete'?r():addEventListener('load',r)),document.fonts?document.fonts.ready:0]).then(()=>setTimeout(go,250));setTimeout(go,4000)}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alta — Proposed Identity Refresh Concepts</title>
+<meta name="description" content="Two proposed identity refresh concepts for Alta (altadaily.com): The Daily Edition and After Hours. Concept work, not Alta's current brand.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:opsz,wght@14..32,400..600&family=Spectral:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F4EFE6;--paper-2:#EAE3D6;--card:#FBF9F4;--ink:#121212;--muted:#5E574D;--rule:#CFC6B6;--red:#A3221B;--champ:#D9C29A;--serif:"Spectral",Georgia,serif;--sans:"Inter",system-ui,sans-serif;--mono:"DM Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans)}
+.skip{position:absolute;left:16px;top:-60px;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:999px}.skip:focus{top:12px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+header{padding:48px 0 32px;border-bottom:2px solid var(--ink)}
+header p.k{font:500 12px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font:600 clamp(40px,5vw,64px)/1.04 var(--serif);letter-spacing:-.025em;margin:12px 0 0;text-wrap:balance}
+header .lede{max-width:40em;margin-top:16px;color:#2A2724}
+section{padding:72px 0;border-bottom:1px solid var(--rule)}
+section.b{background:var(--ink);color:var(--paper);border-color:#333}
+h2{font:600 clamp(32px,3.6vw,48px)/1.06 var(--serif);letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2 em{font-style:italic}
+h3{font:500 12px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;margin:48px 0 16px;color:var(--muted)}
+section.b h3{color:#8A8072}
+.idea{max-width:40em;margin-top:16px}
+section.b .idea{color:rgba(244,239,230,.82)}
+.tag{display:inline-block;margin-top:16px;font:500 13px/1 var(--mono);padding:8px 12px;border-radius:999px;background:var(--ink);color:var(--paper)}
+section.b .tag{background:var(--champ);color:var(--ink)}
+.tests{display:flex;flex-wrap:wrap;gap:24px;align-items:end}
+.tile{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:20px;display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0}
+section.b .tile{background:#1C1B19;border-color:#333}
+.tile span{font:500 12px/1.3 var(--mono);color:var(--muted)}
+section.b .tile span{color:#8A8072}
+.tile.dark{background:var(--ink)}
+.tile.dark svg{color:var(--paper)}
+.ic{border-radius:22%;display:grid;place-items:center}
+.sign{width:100%;max-width:520px}
+.pal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.sw{border-radius:8px;overflow:hidden;border:1px solid var(--rule)}
+section.b .sw{border-color:#333}
+.sw .c{height:96px;display:flex;align-items:end;padding:10px;font:600 22px/1 var(--serif)}
+.sw .m{padding:10px;font:500 13px/1.5 var(--mono);background:var(--card);color:var(--ink)}
+.type{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.type .d{font:600 64px/1 var(--serif);letter-spacing:-.03em}
+.type .d em{font-style:italic}
+.type p.s{font-size:17px;max-width:30em}
+.mono{font-family:var(--mono)}
+.note{margin-top:32px;font-size:15px;color:var(--muted);max-width:44em}
+section.b .note{color:#8A8072}
+footer{padding:40px 0 64px;font-size:14px;color:var(--muted)}
+footer a{color:var(--ink);display:inline-flex;min-height:24px;align-items:center}
+@media (max-width:700px){.wrap{padding:0 16px}.type{grid-template-columns:1fr}.type .d{font-size:44px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 590 250"><path fill="currentColor" d="M55 0L0 250H45L51.75 212.5H108.25L115 250H160L105 0H55ZM58.95 172.5L79.2 60H80.8L101.05 172.5H58.95Z"/><path fill="currentColor" d="M545 250H590L535 0H485L430 250H475L481.75 212.5H538.25L545 250ZM488.95 172.5L509.2 60H510.8L531.05 172.5H488.95Z"/><path fill="currentColor" d="M442.5 47.5V0H292.5V47.5H345V250H390V47.5H442.5Z"/><path fill="currentColor" d="M232.5 0H187.5V202.5V250H232.5H312.5V202.5H232.5V0Z"/></symbol>
+  <symbol id="a" viewBox="0 0 160 250"><path fill="currentColor" d="M55 0L0 250H45L51.75 212.5H108.25L115 250H160L105 0H55ZM58.95 172.5L79.2 60H80.8L101.05 172.5H58.95Z"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+  <p class="k">Proposed identity refresh · not Alta's current brand</p>
+  <h1>Alta, two ways to dress the brand.</h1>
+  <p class="lede">Tier: <b>Refine</b>. Alta's custom ALTA wordmark is strong and stays exactly as drawn. What's missing is a fashion voice: the site reads like any AI app page. Both concepts keep the wordmark, black and white, and the name, and add an editorial type voice, a warm ground and one accent taken from the clothes in Alta's own demo closet.</p>
+</div></header>
+<main id="main">
+<section aria-labelledby="a-h"><div class="wrap">
+  <h2 id="a-h">A · <em>The Daily Edition</em></h2>
+  <p class="idea">Alta Daily as a fashion paper that comes out every morning: the wordmark becomes a masthead, the day's outfit is the cover, and the features read like a table of contents. Answers the positioning line: look like the fashion press that writes about you.</p>
+  <span class="tag">Recommended · used on the redesign</span>
+  <h3>Logo size tests</h3>
+  <div class="tests">
+    <div class="tile"><svg width="16" height="16" viewBox="0 0 160 250" aria-hidden="true" style="width:auto;height:16px"><use href="#a"/></svg><span>16px favicon</span></div>
+    <div class="tile"><svg viewBox="0 0 160 250" aria-hidden="true" style="height:44px;width:auto"><use href="#a"/></svg><span>44px tab bar</span></div>
+    <div class="tile"><div class="ic" style="width:128px;height:128px;background:#F4EFE6;border:1px solid var(--rule)"><svg viewBox="0 0 160 250" aria-hidden="true" style="height:70px;width:auto"><use href="#a"/></svg></div><span>App icon (512 scaled)</span></div>
+    <div class="tile dark"><svg viewBox="0 0 590 250" aria-hidden="true" style="width:180px;height:auto"><use href="#logo"/></svg><span style="color:#8A8072">One color on ink</span></div>
+    <div class="tile" style="flex:1 1 320px"><svg class="sign" viewBox="0 0 590 250" aria-hidden="true"><use href="#logo"/></svg><span>Masthead / storefront sign</span></div>
+  </div>
+  <h3>Palette (text pairs checked for contrast)</h3>
+  <div class="pal">
+    <div class="sw"><div class="c" style="background:#F4EFE6;color:#121212">Aa</div><div class="m">Paper #F4EFE6<br>Ink on paper 16.4:1</div></div>
+    <div class="sw"><div class="c" style="background:#EAE3D6;color:#5E574D">Aa</div><div class="m">Paper 2 #EAE3D6<br>Muted on it 5.6:1</div></div>
+    <div class="sw"><div class="c" style="background:#121212;color:#F4EFE6">Aa</div><div class="m">Ink #121212<br>Paper on ink 16.4:1</div></div>
+    <div class="sw"><div class="c" style="background:#F4EFE6;color:#A3221B">Aa</div><div class="m">Tag red #A3221B<br>On paper 6.5:1 (from the red flats)</div></div>
+    <div class="sw"><div class="c" style="background:#FBF9F4;color:#5E574D">Aa</div><div class="m">Muted #5E574D<br>On card 6.8:1</div></div>
+  </div>
+  <h3>Type</h3>
+  <div class="type">
+    <div><p class="d">Dress with <em>confidence.</em></p><p class="mono" style="font-size:13px;color:var(--muted)">Spectral 600 / 600 italic — display, ≥22px</p></div>
+    <div><p class="s">Inter 400 for body at 16–18px, with DM Mono 500 for dates, folios and labels: THE DAILY EDITION · MONDAY. Alta's licensed NB International Pro can replace Inter if the team keeps its license.</p></div>
+  </div>
+</div></section>
+
+<section class="b" aria-labelledby="b-h"><div class="wrap">
+  <h2 id="b-h">B · <em>After Hours</em></h2>
+  <p class="idea">Keep today's all-black ground and push it toward evening wear: ink everywhere, champagne taken from the gold hoops and drop earrings, Spectral italic only for single words. Closer to the current site; less of a change for the team.</p>
+  <span class="tag">Alternate</span>
+  <h3>Logo size tests</h3>
+  <div class="tests">
+    <div class="tile"><svg viewBox="0 0 160 250" aria-hidden="true" style="height:16px;width:auto;color:#D9C29A"><use href="#a"/></svg><span>16px favicon</span></div>
+    <div class="tile"><svg viewBox="0 0 160 250" aria-hidden="true" style="height:44px;width:auto;color:#F4EFE6"><use href="#a"/></svg><span>44px tab bar</span></div>
+    <div class="tile"><div class="ic" style="width:128px;height:128px;background:#121212;border:1px solid #333"><svg viewBox="0 0 160 250" aria-hidden="true" style="height:70px;width:auto;color:#D9C29A"><use href="#a"/></svg></div><span>App icon (512 scaled)</span></div>
+    <div class="tile" style="flex:1 1 320px"><svg class="sign" viewBox="0 0 590 250" aria-hidden="true" style="color:#D9C29A"><use href="#logo"/></svg><span>Masthead / storefront sign</span></div>
+  </div>
+  <h3>Palette</h3>
+  <div class="pal">
+    <div class="sw"><div class="c" style="background:#121212;color:#F4EFE6">Aa</div><div class="m">Ink #121212<br>Paper on ink 16.4:1</div></div>
+    <div class="sw"><div class="c" style="background:#121212;color:#D9C29A">Aa</div><div class="m">Champagne #D9C29A<br>On ink 10.8:1</div></div>
+    <div class="sw"><div class="c" style="background:#121212;color:#8A8072">Aa</div><div class="m">Smoke #8A8072<br>On ink 4.8:1</div></div>
+    <div class="sw"><div class="c" style="background:#D9C29A;color:#121212">Aa</div><div class="m">Ink on champagne 10.8:1</div></div>
+  </div>
+  <h3>Type</h3>
+  <div class="type">
+    <div><p class="d" style="font-family:var(--sans);font-weight:600;letter-spacing:-.04em">Dress with <em style="font-family:var(--serif)">confidence.</em></p><p class="mono" style="font-size:13px;color:#8A8072">Inter 600 display + Spectral 600 italic accents</p></div>
+    <div><p class="s" style="color:rgba(244,239,230,.82)">One family does the work; the serif italic appears only on the word that carries the feeling.</p></div>
+  </div>
+  <p class="note">Flora (image generation) was unavailable for this run, so neither concept includes generated mark explorations or applied mockups yet. Both keep Alta's existing wordmark, so no new mark needs a trademark search; any new symbol added later would.</p>
+</div></section>
+</main>
+<footer><div class="wrap">Proposed concepts by Finrez for Alta (Flagship AI, Inc.). <a href="../">Back to the redesign</a></div></footer>
+</body>
+</html>
