@@ -76,3 +76,9 @@ OG video: `og/og-video.mp4` (1200×630, 60 fps, 8 s), image `og/og-image.jpg`, s
 
 ## Revision — 2026-12-07
 Removed the serif (Spectral) and every single-word italic accent from the page, brand board and OG video at Sean's direction. Display type is now Inter 700 with tight tracking, matching Alta's grotesk; chapter numerals changed from roman to 01/02/03. axe still 0 violations at 1440/390/360; OG video re-cut.
+
+## Revision — 2026-12-07 (hero)
+- Header always shows the ALTA logo (it was hidden until scroll).
+- The folio banner is now a ticker (date, TIME Best Inventions 2025, 100M+ outfits, 20M+ closet items, press, CFDA, Free on iPhone, Made in NYC) with a pause button; it pauses on hover/focus and stays still under reduced motion.
+- Headline resized so "confidence." no longer clips at 1440/390/360.
+- The static cover figure is now a looping generative sequence: the 17-piece closet → the prompt "Look professional at work" types in and six pieces are picked → they settle into a flat-lay → a scan line dresses the avatar in them. ~10 s loop with a pause button; reduced motion shows the finished look. Phones get a 4:5 stage with the flat-lay and avatar side by side.
