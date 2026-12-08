@@ -118,8 +118,8 @@ html.menu-lock .tabbar{opacity:0;pointer-events:none}
 
 /* cover */
 .cover{padding:var(--s3) 0 var(--s6);position:relative}
-.folio{display:flex;align-items:center;gap:var(--s2);font:500 12px/1.4 var(--mono);letter-spacing:var(--track-label);text-transform:uppercase;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);min-height:44px}
-.tick-win{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 48px),transparent)}
+.folio{display:flex;align-items:center;gap:var(--s2);width:100vw;margin-left:calc(50% - 50vw);padding:0;gap:0;font:500 12px/1.4 var(--mono);letter-spacing:var(--track-label);text-transform:uppercase;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);min-height:44px}
+.tick-win{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent)}
 .tick{display:flex;width:max-content;will-change:transform}
 .tick-set{display:flex;list-style:none;margin:0;padding:0}
 .tick-set li{display:inline-flex;align-items:center;white-space:nowrap;padding:0 18px 0 0}
@@ -128,7 +128,7 @@ html.menu-lock .tabbar{opacity:0;pointer-events:none}
 html.js .tick.run{animation:tick var(--tick-d,40s) linear infinite}
 .folio:hover .tick.run,.folio:focus-within .tick.run,.tick.paused{animation-play-state:paused}
 @keyframes tick{to{transform:translate3d(-50%,0,0)}}
-.tick-pause{flex:0 0 44px;height:44px;border:0;background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;border-left:1px solid var(--rule)}
+.tick-pause{flex:0 0 52px;height:44px;border:0;background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;border-left:1px solid var(--rule)}
 .tick-pause svg{width:14px;height:14px}
 .tick-pause .pl,.tick-pause[aria-pressed=true] .pa{display:none}
 .tick-pause[aria-pressed=true] .pl{display:inline}
