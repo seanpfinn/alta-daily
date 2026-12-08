@@ -20,7 +20,7 @@
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Alta wordmark as a magazine masthead over a flat-lay of a blazer, sweater, trousers, pumps and bag from one closet.">
+<meta property="og:image:alt" content="Dress with confidence: a flat-lay of a blazer, sweater, trousers, pumps and bag from one closet, and the same outfit on an Alta avatar.">
 <meta property="og:video" content="https://alta-daily.vercel.app/og/og-video.mp4">
 <meta property="og:video:url" content="https://alta-daily.vercel.app/og/og-video.mp4">
 <meta property="og:video:secure_url" content="https://alta-daily.vercel.app/og/og-video.mp4">
@@ -32,7 +32,7 @@
 <meta name="twitter:title" content="Alta — Your personal AI stylist that truly gets you">
 <meta name="twitter:description" content="Outfits from the clothes you already own, tried on your avatar first. Free on iPhone.">
 <meta name="twitter:image" content="https://alta-daily.vercel.app/og/og-image.jpg">
-<meta name="twitter:image:alt" content="The Alta wordmark as a magazine masthead over a flat-lay of clothes from one closet.">
+<meta name="twitter:image:alt" content="Dress with confidence: a flat-lay from one closet and the same outfit on an Alta avatar.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
@@ -114,12 +114,10 @@ html.js .tick.run{animation:tick var(--tick-d,40s) linear infinite}
 .tick-pause svg{width:14px;height:14px}
 .tick-pause .pl,.tick-pause[aria-pressed=true] .pa{display:none}
 .tick-pause[aria-pressed=true] .pl{display:inline}
-.masthead{color:var(--ink);margin:clamp(12px,2vw,24px) auto 0;width:min(100%,calc(36vh * 2.36),1060px)}
-.masthead svg{width:100%;height:auto}
-.cover-grid{display:grid;grid-template-columns:1fr minmax(260px,320px) 1fr;gap:var(--s5);align-items:start;margin-top:calc(-1 * clamp(110px,12vw,170px));position:relative}
-.cover-left{padding-top:calc(clamp(110px,12vw,170px) + 28px)}
-.cover-right{padding-top:calc(clamp(110px,12vw,170px) + 28px)}
-.cover h1{font:700 clamp(40px,4.3vw,62px)/1.0 var(--sans);letter-spacing:-.04em}
+.cover-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,300px) minmax(0,.8fr);gap:var(--s5);align-items:start;margin-top:clamp(32px,4vw,56px);position:relative}
+.cover-left{padding-top:var(--s2)}
+.cover-right{padding-top:var(--s2)}
+.cover h1{font:700 clamp(52px,7vw,108px)/.98 var(--sans);letter-spacing:-.05em}
 
 .cover .lede{margin-top:var(--s4);font-size:18px;line-height:1.55;max-width:24em;color:var(--ink-2)}
 .cover .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5)}
@@ -342,16 +340,14 @@ html.motion [data-r=wipe].in{clip-path:inset(0 0 0 0)}
 html.js .cover .mask>span{transform:translateY(105%)}
 html.js .cover .fade{opacity:0;transform:translateY(16px)}
 html.js .cover .figure{opacity:0;transform:translateY(40px) scale(.97)}
-html.js .cover .masthead{opacity:0;transform:translateY(-10px)}
 html.ready .cover .mask>span{transform:none;transition:transform .8s var(--ease-out);transition-delay:var(--d,0ms)}
 html.ready .cover .fade{opacity:1;transform:none;transition:opacity .6s var(--ease-out),transform .6s var(--ease-out);transition-delay:var(--d,0ms)}
 html.ready .cover .figure{opacity:1;transform:none;transition:opacity .7s var(--ease-out),transform .9s var(--ease-spring);transition-delay:520ms}
-html.ready .cover .masthead{opacity:1;transform:none;transition:opacity .6s,transform .6s var(--ease-out)}
 .count{font-variant-numeric:tabular-nums}
 
 @media (prefers-reduced-motion:reduce){
   html.motion [data-r],html.motion [data-r=wipe]{opacity:1!important;transform:none!important;clip-path:none!important;transition:opacity .2s!important}
-  html.js .cover .mask>span,html.js .cover .fade,html.js .cover .figure,html.js .cover .masthead{opacity:1!important;transform:none!important;transition:none!important}
+  html.js .cover .mask>span,html.js .cover .fade,html.js .cover .figure,html.js .cover .figure{opacity:1!important;transform:none!important;transition:none!important}
   .board .piece.drop{animation:fadeonly .2s both}
   @keyframes fadeonly{from{opacity:0}to{opacity:1}}
   .dip .on{clip-path:none!important;transition:none}
@@ -371,7 +367,6 @@ html.ready .cover .masthead{opacity:1;transform:none;transition:opacity .6s,tran
   .menu-panel.open{display:block}
   .menu-panel ul{list-style:none;margin:0;padding:0}
   .menu-panel a{display:flex;align-items:center;min-height:52px;font:600 24px/1 var(--sans);text-decoration:none;border-bottom:1px solid var(--rule)}
-  .masthead{width:100%}
   .cover-grid{display:flex;flex-direction:column;margin-top:var(--s4);gap:0}
   .cover-left{display:contents}
   .cover h1{order:1}
@@ -381,7 +376,7 @@ html.ready .cover .masthead{opacity:1;transform:none;transition:opacity .6s,tran
   .cover .free{order:4}
   .cover-right{order:5;padding-top:var(--s4);margin:0 -16px}
   .cover .ctas{display:none}
-  .cover h1{font-size:clamp(40px,11.6vw,60px)}
+  .cover h1{font-size:clamp(52px,16.8vw,80px);line-height:.98}
   .lines{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px 8px;scroll-padding-inline:16px}
   .lines li{flex:0 0 72%;scroll-snap-align:start;background:var(--card);border-radius:8px;padding:0 16px;border:0!important}
   .break{min-height:70vh}
@@ -481,7 +476,6 @@ html.ready .cover .masthead{opacity:1;transform:none;transition:opacity .6s,tran
       </ul></div></div>
       <button class="tick-pause" id="tickPause" type="button" aria-pressed="false" aria-label="Pause the banner"><svg viewBox="0 0 16 16" aria-hidden="true"><rect class="pa" x="4" y="3" width="3" height="10" fill="currentColor"/><rect class="pa" x="9" y="3" width="3" height="10" fill="currentColor"/><path class="pl" d="M5 3l8 5-8 5z" fill="currentColor"/></svg></button>
     </aside>
-    <div class="masthead" role="img" aria-label="Alta"><svg viewBox="0 0 590 250" aria-hidden="true"><use href="#brand-logo"/></svg></div>
     <div class="cover-grid">
       <div class="cover-left">
         <h1 id="h1"><span class="mask"><span style="--d:120ms">Dress with</span></span><span class="mask"><span style="--d:220ms">confidence.</span></span></h1>
@@ -838,7 +832,7 @@ if(tick){const set=tick.querySelector('.tick-set');const c=set.cloneNode(true);c
    if(state==='ask'){order.forEach(k=>{if(!pick.includes(k))o[k][3]=.18})}
    if(state==='lay'||state==='dress'){const F={'black-blazer':[.17,.27,.3],'rust-sweater':[.44,.27,.26],'sunglasses':[.44,.46,.2],'olive-trousers':[.15,.66,.3],'black-pumps':[.42,.66,.22],'hobo-bag':[.3,.86,.2]};
     order.forEach(k=>{o[k]=F[k]?[...F[k],1]:[o[k][0],o[k][1],o[k][2],0]})}
-   if(state==='dress'){pick.forEach(k=>{o[k][0]*=.62;o[k][2]*=.8})}
+   if(state==='dress'){const X={'black-blazer':.15,'rust-sweater':.38,'sunglasses':.38,'olive-trousers':.14,'black-pumps':.35,'hobo-bag':.25};pick.forEach(k=>{o[k][0]=X[k];o[k][2]*=.8})}
   }return o}
  let cur='closet';
  function apply(state){const o=L(state);order.forEach(k=>{const [cx,cy,sz,op]=o[k];const sc=sz/BASE;const px=cx*W-sz*W/2,py=cy*H-sz*W/2;const e=els[k];e.style.transform=`translate3d(${px.toFixed(1)}px,${py.toFixed(1)}px,0) scale(${sc.toFixed(3)})`;e.style.opacity=op;e.classList.toggle('pick',state==='ask'&&pick.includes(k))})}

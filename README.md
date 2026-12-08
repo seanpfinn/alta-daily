@@ -25,7 +25,7 @@ The custom ALTA wordmark is kept exactly as drawn (traced from the site's own SV
 This is a **proposed refresh, not Alta's current brand.** Neither concept adds a new mark; if a new symbol is added later, run a trademark search before adopting it. Inter stands in for Alta's licensed NB International Pro, which can drop straight in if they keep the license.
 
 ## Composition
-Hero archetype: **magazine cover** (masthead across the top, avatar overlapping the bottom of the letters, headline + CTAs left, four cover lines right that jump to the chapters). Page structure: **chapters with full-screen breaks** (01 The closet, 02 The week, 03 Try it on), then Concierge, a table-of-contents feature index, press, FAQ and a goal chooser. Chosen over an index-as-hero and a garment-rail panorama because the cover is the one format Alta's audience reads every day and it lets the clothes, not a phone frame, lead. Phones get their own cover: masthead, headline beside the figure, swipeable cover lines.
+Hero archetype: **magazine cover**, revised: the masthead was removed at Sean's direction and the headline now leads (originally masthead across the top, avatar overlapping the bottom of the letters, headline + CTAs left, four cover lines right that jump to the chapters). Page structure: **chapters with full-screen breaks** (01 The closet, 02 The week, 03 Try it on), then Concierge, a table-of-contents feature index, press, FAQ and a goal chooser. Chosen over an index-as-hero and a garment-rail panorama because the cover is the one format Alta's audience reads every day and it lets the clothes, not a phone frame, lead. Phones get their own cover: masthead, headline beside the figure, swipeable cover lines.
 
 ## Audit summary (by business impact)
 1. **The best proof is invisible.** 100M+ outfits, 20M+ closet items, Vogue Business 100 Innovators, CFDA, GMA are baked into one image; its alt text doesn't match (it mentions TIME, which the image doesn't show, and none of the numbers). → Set them as live text.
@@ -82,3 +82,6 @@ Removed the serif (Spectral) and every single-word italic accent from the page, 
 - The folio banner is now a ticker (date, TIME Best Inventions 2025, 100M+ outfits, 20M+ closet items, press, CFDA, Free on iPhone, Made in NYC) with a pause button; it pauses on hover/focus and stays still under reduced motion.
 - Headline resized so "confidence." no longer clips at 1440/390/360.
 - The static cover figure is now a looping generative sequence: the 17-piece closet → the prompt "Look professional at work" types in and six pieces are picked → they settle into a flat-lay → a scan line dresses the avatar in them. ~10 s loop with a pause button; reduced motion shows the finished look. Phones get a 4:5 stage with the flat-lay and avatar side by side.
+
+## Revision — 2026-12-07 (masthead)
+- Removed the oversized ALTA masthead from the hero; the header logo carries the brand. The headline "Dress with confidence." is now the hero's lead at ~101px desktop / ~66px phone, in a 1.3 / 300px / 0.8 grid with the generative stage centered. OG video re-cut to match.
