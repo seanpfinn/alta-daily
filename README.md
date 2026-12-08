@@ -19,13 +19,13 @@ Alta Daily, read literally: a fashion paper that comes out every morning. The AL
 ## Brand refinement
 Scores (1–3): logo 3, distinctiveness 1, color 2, type 2, imagery 2, consistency 2, fit 1. **Tier: Refine.**
 The custom ALTA wordmark is kept exactly as drawn (traced from the site's own SVG). Two proposed concepts are on the [brand board](brand/):
-- **A · The Daily Edition (used here):** paper #F4EFE6, ink #121212, tag red #A3221B (sampled from the red flats in Alta's demo closet); Spectral + Inter + DM Mono.
-- **B · After Hours:** stays on black, adds champagne #D9C29A from the gold jewelry; Inter with Spectral italic accents.
+- **A · The Daily Edition (used here):** paper #F4EFE6, ink #121212, tag red #A3221B (sampled from the red flats in Alta's demo closet); Inter (display + body) + DM Mono labels. No serif: Alta's own type is a grotesk.
+- **B · After Hours:** stays on black, adds champagne #D9C29A from the gold jewelry; Inter only.
 
-This is a **proposed refresh, not Alta's current brand.** Neither concept adds a new mark; if a new symbol is added later, run a trademark search before adopting it. Spectral replaces nothing on the live site — Alta's licensed NB International Pro can stand in for Inter if they keep the license.
+This is a **proposed refresh, not Alta's current brand.** Neither concept adds a new mark; if a new symbol is added later, run a trademark search before adopting it. Inter stands in for Alta's licensed NB International Pro, which can drop straight in if they keep the license.
 
 ## Composition
-Hero archetype: **magazine cover** (masthead across the top, avatar overlapping the bottom of the letters, headline + CTAs left, four cover lines right that jump to the chapters). Page structure: **chapters with full-screen breaks** (I. The closet, II. The week, III. Try it on), then Concierge, a table-of-contents feature index, press, FAQ and a goal chooser. Chosen over an index-as-hero and a garment-rail panorama because the cover is the one format Alta's audience reads every day and it lets the clothes, not a phone frame, lead. Phones get their own cover: masthead, headline beside the figure, swipeable cover lines.
+Hero archetype: **magazine cover** (masthead across the top, avatar overlapping the bottom of the letters, headline + CTAs left, four cover lines right that jump to the chapters). Page structure: **chapters with full-screen breaks** (01 The closet, 02 The week, 03 Try it on), then Concierge, a table-of-contents feature index, press, FAQ and a goal chooser. Chosen over an index-as-hero and a garment-rail panorama because the cover is the one format Alta's audience reads every day and it lets the clothes, not a phone frame, lead. Phones get their own cover: masthead, headline beside the figure, swipeable cover lines.
 
 ## Audit summary (by business impact)
 1. **The best proof is invisible.** 100M+ outfits, 20M+ closet items, Vogue Business 100 Innovators, CFDA, GMA are baked into one image; its alt text doesn't match (it mentions TIME, which the image doesn't show, and none of the numbers). → Set them as live text.
@@ -59,7 +59,7 @@ Hero archetype: **magazine cover** (masthead across the top, avatar overlapping 
 Whering outfit planner (week strip over one flat-lay), Alta's own Today screen (occasion + flat-lay), Craft download band (App Store + continue on web), Cloudflare press grid (honor as text, not logos), Jeton closing number.
 
 ## Spacing, type and performance
-Spacing tokens 8/12/16/24/32/48/64 and fluid section padding; Spectral display (no hairline faces), Inter body ≥16px on phones, DM Mono labels ≥12px. axe (WCAG 2.2 AA + best practice): 0 violations at 1440/390/360. No horizontal overflow; the readout reserves its tallest state so day switching never shifts layout. Cutouts are WebP (~30 KB avatar). One rAF scroll handler; reduced motion shows everything at rest.
+Spacing tokens 8/12/16/24/32/48/64 and fluid section padding; one sans family (Inter 700 display with tight tracking, 400 body ≥16px on phones), DM Mono labels ≥12px. Each headline is set in a single face, weight and style. axe (WCAG 2.2 AA + best practice): 0 violations at 1440/390/360. No horizontal overflow; the readout reserves its tallest state so day switching never shifts layout. Cutouts are WebP (~30 KB avatar). One rAF scroll handler; reduced motion shows everything at rest.
 
 ## Before launch
 - Swap video-frame cutouts for full-resolution product images and avatar renders.
@@ -73,3 +73,6 @@ OG video: `og/og-video.mp4` (1200×630, 60 fps, 8 s), image `og/og-image.jpg`, s
 
 ## Files
 `index.html` · `brand/index.html` · `img/` · `og/` · `logo.svg` · `favicon.svg` · icons + `site.webmanifest`
+
+## Revision — 2026-12-07
+Removed the serif (Spectral) and every single-word italic accent from the page, brand board and OG video at Sean's direction. Display type is now Inter 700 with tight tracking, matching Alta's grotesk; chapter numerals changed from roman to 01/02/03. axe still 0 violations at 1440/390/360; OG video re-cut.
