@@ -94,3 +94,9 @@ Removed the serif (Spectral) and every single-word italic accent from the page, 
 - Garment and avatar cutouts rebuilt from native 950×1920 video frames (previously screen captures at ~0.7×), super-resolved 2× (EDSR) and re-masked; WebP, 9–41 KB each.
 - Phone recording now sits centered over the seam of the The pieces / On you diptych; flat-lay rearranged to clear it.
 - Captions softened to muted gray (phone labels on light glass; hero caption fully muted).
+
+## Revision — 2026-12-08 (tighter, closer to Alta's brand)
+- **Palette switched to concept B "After Hours":** ink #0E0E0E ground, paper text, champagne #D9C29A accents, closer to Alta's own black-and-white site. Product imagery (hero stage, week board, rail, fitting room) sits on light "studio" cards so dark garments stay legible.
+- **About half the length:** 12,486px → 6,774px on desktop, 13,392px → 8,041px on phones. The Concierge chapter, feature index and FAQ are gone (Concierge is now step 04 in the closet section and links to their FAQ page; daily outfits, trips and wishlist are folded into the week intro); the three full-screen chapter breaks became numbered section headings; the press block is condensed.
+- **Real app recording in the hero:** Alta's own "How can I style you?" recording sits beside the generative animation on desktop, and beside the intro on phones.
+- JSON-LD: Concierge Service and FAQPage removed with those sections. OG video re-cut in the new palette.
