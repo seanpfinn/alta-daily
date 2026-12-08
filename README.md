@@ -48,7 +48,7 @@ Hero archetype: **magazine cover**, revised: the masthead was removed at Sean's 
 - **Closet Concierge chapter** (KonMari, six cities, 3 hours, ~150 pieces) and the concierge FAQ with FAQPage markup.
 - Press chapter: 100M+ count-up, six honors, outlet line, partner line (Rent the Runway +35% engagement, Gap, e.l.f., Public School, Poshmark), link to the archive.
 - Style-goal chips that answer in place; App Store + web sign-in CTAs.
-- Mobile tab bar (A monogram · Closet · Week · Try on · Get app) with scroll-spy.
+- Mobile tab bar (Closet · Week · Try on · Get app) with scroll-spy.
 
 ## Images and media
 - **Flora was unavailable** (workspace at its 3-project limit), so no generated imagery is used. Every garment and the cover avatar are **cut out of Alta's own landing-page videos** (`LandingPageHero.mp4`), and posters come from Alta's recordings. Cutouts are upscaled from video frames — replace with Alta's full-resolution product images and avatar renders before launch.
@@ -85,3 +85,7 @@ Removed the serif (Spectral) and every single-word italic accent from the page, 
 
 ## Revision — 2026-12-07 (masthead)
 - Removed the oversized ALTA masthead from the hero; the header logo carries the brand. The headline "Dress with confidence." is now the hero's lead at ~101px desktop / ~66px phone, in a 1.3 / 300px / 0.8 grid with the generative stage centered. OG video re-cut to match.
+
+## Revision — 2026-12-07 (mobile nav)
+- Frosted-glass header that extends under the status bar; icon menu button (morphs to an X) opens a full-screen frosted menu with large links and Sign in / Get the app; the tab bar hides while it's open.
+- Tab bar now holds only the quick links and the CTA (logo removed).

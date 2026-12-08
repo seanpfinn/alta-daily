@@ -84,9 +84,11 @@ main>section,main>div{overflow-x:clip}
 .link:hover,.link:focus-visible{background-size:100% 1.5px}
 
 /* header */
-.top{position:sticky;top:0;z-index:50;padding-top:env(safe-area-inset-top);background:rgba(244,239,230,.64);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+.top{position:sticky;top:0;z-index:80;padding-top:env(safe-area-inset-top);background:rgba(244,239,230,.64);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
 .top::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:200px;background:inherit;-webkit-backdrop-filter:inherit;backdrop-filter:inherit;pointer-events:none}
-.top.menu-open{background:rgba(244,239,230,.82)}
+.top.menu-open{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;border-color:transparent}
+.top.menu-open::before{opacity:0}
+html.menu-lock .tabbar{opacity:0;pointer-events:none}
 .top.scrolled{border-color:var(--rule)}
 .top .wrap{display:flex;align-items:center;gap:var(--s4);height:64px}
 .top .brand{display:inline-flex;align-items:center;min-height:44px;color:var(--ink)}
@@ -106,7 +108,7 @@ main>section,main>div{overflow-x:clip}
 .menu-btn[aria-expanded=true]{background:var(--ink);color:var(--paper)}
 .menu-btn[aria-expanded=true] .bars i:first-child{top:5px;transform:rotate(45deg)}
 .menu-btn[aria-expanded=true] .bars i:last-child{top:5px;transform:rotate(-45deg)}
-.scrim{position:fixed;inset:0;z-index:45;background:rgba(18,18,18,.28);opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim{position:fixed;inset:0;z-index:65;background:rgba(18,18,18,.28);opacity:0;pointer-events:none;transition:opacity .3s}
 .scrim.on{opacity:1;pointer-events:auto}
 .menu-panel{display:none}
 
@@ -376,14 +378,16 @@ html.ready .cover .figure{opacity:1;transform:none;transition:opacity .7s var(--
   .wrap{padding:0 16px}
   .top .wrap>nav,.top .acts{display:none}
   .menu-btn{display:grid}
-  .menu-panel{display:block;position:fixed;z-index:49;left:0;right:0;top:calc(64px + env(safe-area-inset-top));padding:8px 16px 20px;border-bottom:1px solid var(--rule);background:rgba(244,239,230,.86);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .45s var(--ease-out),visibility 0s .45s}
-  .menu-panel.open{clip-path:inset(0 0 -40px 0);visibility:visible;transition:clip-path .5s var(--ease-out),visibility 0s}
+  .menu-panel{display:flex;flex-direction:column;position:fixed;z-index:70;inset:0;height:100vh;height:100dvh;padding:calc(64px + env(safe-area-inset-top) + 8px) 16px calc(24px + env(safe-area-inset-bottom));background:rgba(244,239,230,.84);-webkit-backdrop-filter:blur(28px) saturate(180%);backdrop-filter:blur(28px) saturate(180%);overflow-y:auto;overscroll-behavior:contain;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .5s var(--ease-out),visibility 0s .5s}
+  .menu-panel.open{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .55s var(--ease-out),visibility 0s}
   .menu-panel ul{list-style:none;margin:0;padding:0}
   .menu-panel li{opacity:0;transform:translateY(-8px);transition:opacity .3s,transform .4s var(--ease-out)}
   .menu-panel.open li{opacity:1;transform:none;transition-delay:calc(var(--i) * 40ms + 80ms)}
-  .menu-panel a:not(.btn){display:flex;align-items:center;justify-content:space-between;min-height:56px;font:600 26px/1 var(--sans);letter-spacing:-.03em;text-decoration:none;border-bottom:1px solid var(--rule)}
+  .menu-panel a:not(.btn){display:flex;align-items:center;justify-content:space-between;min-height:68px;font:700 clamp(32px,9vw,44px)/1 var(--sans);letter-spacing:-.03em;text-decoration:none;border-bottom:1px solid var(--rule)}
   .menu-panel a:not(.btn)::after{content:"→";font:400 18px/1 var(--sans);color:var(--muted)}
-  .menu-panel .menu-cta{display:flex;gap:10px;margin-top:20px}
+  .menu-panel nav{display:flex;flex-direction:column;flex:1}
+  .menu-panel ul{display:flex;flex-direction:column;flex:1}
+  .menu-panel .menu-cta{display:flex;gap:10px;margin-top:auto;padding-top:24px}
   .menu-panel .menu-cta .btn{flex:1}
   .menu-panel .menu-cta a::after{content:none}
   .cover-grid{display:flex;flex-direction:column;margin-top:var(--s4);gap:0}
@@ -426,8 +430,6 @@ html.ready .cover .figure{opacity:1;transform:none;transition:opacity .7s var(--
   html.js .tabbar.in{transform:none;transition:transform .7s var(--ease-spring)}
   html.js .tabbar.in>*{opacity:1;transition:opacity .4s;transition-delay:calc(var(--i) * 60ms + 200ms)}
   .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:48px;min-width:48px;text-decoration:none;color:var(--paper);border-radius:14px;position:relative;font:500 12px/1 var(--sans);flex:1}
-  .tabbar .mono-a{flex:0 0 48px;color:var(--paper)}
-  .tabbar .mono-a svg{width:22px;height:auto}
   .tabbar svg.ic{width:20px;height:20px}
   .tabbar a.on{background:rgba(255,255,255,.1)}
   .tabbar a.on::before{content:"";position:absolute;top:5px;right:calc(50% - 16px);width:6px;height:6px;border-radius:50%;background:#E5483F;animation:dot .4s var(--ease-spring)}
@@ -757,7 +759,6 @@ html.ready .cover .figure{opacity:1;transform:none;transition:opacity .7s var(--
 </footer>
 
 <nav class="tabbar" id="tabbar" aria-label="Quick actions">
-  <a class="mono-a" href="#main" style="--i:0" aria-label="Back to top"><svg viewBox="0 0 160 250" aria-hidden="true"><use href="#brand-a"/></svg></a>
   <a href="#closet" data-spy="closet" style="--i:1"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 5a2 2 0 1 1 2 2c-1 0-2 .6-2 1.6V9l8.4 5.6c.9.6.5 2-.6 2H4.2c-1.1 0-1.5-1.4-.6-2L12 9"/></svg><span class="t">Closet</span></a>
   <a href="#week" data-spy="week" style="--i:2"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="t">Week</span></a>
   <a href="#fitting" data-spy="fitting" style="--i:3"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="6" r="3"/><path d="M6 21v-5a6 6 0 0 1 12 0v5"/></svg><span class="t">Try on</span></a>
@@ -778,9 +779,9 @@ $('#yr').textContent=today.getUTCFullYear();
 // menu
 const mb=$('.menu-btn'),mp=$('#menu');
 const scrim=$('#scrim'),hdr=$('#top');
-const setMenu=o=>{mp.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Open menu');scrim.classList.toggle('on',o);hdr.classList.toggle('menu-open',o)};
-const closeMenu=(f)=>{setMenu(false);if(f)mb.focus()};
-mb.addEventListener('click',()=>{const o=!mp.classList.contains('open');setMenu(o);if(o)setTimeout(()=>mp.querySelector('a').focus(),60)});
+const setMenu=o=>{document.documentElement.classList.toggle('menu-lock',o);mp.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Open menu');scrim.classList.toggle('on',o);hdr.classList.toggle('menu-open',o)};
+const closeMenu=(f)=>{setMenu(false);if(f)mb.focus({preventScroll:true})};
+mb.addEventListener('click',()=>{const o=!mp.classList.contains('open');setMenu(o);if(o)setTimeout(()=>mp.querySelector('a').focus({preventScroll:true}),60)});
 scrim.addEventListener('click',()=>closeMenu(true));
 addEventListener('resize',()=>{if(innerWidth>980&&mp.classList.contains('open'))closeMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mp.classList.contains('open'))closeMenu(true)});
