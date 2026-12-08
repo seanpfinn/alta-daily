@@ -2,8 +2,8 @@
 
 A homepage redesign proposal for **Alta** (Flagship AI, Inc. dba Alta Daily), the AI stylist and digital-closet app. Built by Finrez.
 
-Live preview: {{URL}}/
-Proposed identity concepts: {{URL}}/brand/
+Live preview: https://alta-daily.vercel.app/
+Proposed identity concepts: https://alta-daily.vercel.app/brand/
 
 ![Social preview](og/og-preview.gif)
 
@@ -68,7 +68,7 @@ Spacing tokens 8/12/16/24/32/48/64 and fluid section padding; Spectral display (
 - Point the App Store links to the right regional listing if needed.
 
 ## Social preview and metadata
-Live URL: {{URL}}/ — `og:url` and the canonical point there until launch. **At launch, find-and-replace `{{URL}}` with `https://www.altadaily.com`** and re-scrape in the Facebook Sharing Debugger.
+Live URL: https://alta-daily.vercel.app/ — `og:url` and the canonical point there until launch. **At launch, find-and-replace `https://alta-daily.vercel.app` with `https://www.altadaily.com`** and re-scrape in the Facebook Sharing Debugger.
 OG video: `og/og-video.mp4` (1200×630, 60 fps, 8 s), image `og/og-image.jpg`, source `og/og-video.html`.
 
 ## Files
