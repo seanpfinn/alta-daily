@@ -164,7 +164,7 @@ html.js .tick.run{animation:tick var(--tick-d,40s) linear infinite}
 .gen-pause .pl,.gen-pause[aria-pressed=true] .pa{display:none}
 .gen-pause[aria-pressed=true] .pl{display:inline}
 .credit{margin-top:var(--s3);font:400 13px/1.6 var(--mono);letter-spacing:.01em;color:var(--muted);text-align:center;max-width:30em;margin-left:auto;margin-right:auto}
-.credit b{font-weight:500;color:var(--ink)}
+.credit b{font-weight:500;color:var(--muted)}
 .lines{list-style:none;margin:0;padding:0;counter-reset:cl}
 .lines li+li{border-top:1px solid var(--rule)}
 .lines a{display:block;text-decoration:none;padding:18px 0;min-height:44px}
@@ -190,7 +190,7 @@ html.js .tick.run{animation:tick var(--tick-d,40s) linear infinite}
 .fact .src{margin-top:var(--s2);font:500 12px/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .phone{position:relative;border-radius:36px;overflow:hidden;background:#fff;aspect-ratio:9/16;box-shadow:0 30px 60px -20px rgba(18,18,18,.35),0 0 0 1px rgba(18,18,18,.08)}
 .phone video,.phone img{width:100%;height:100%;object-fit:cover}
-.phone figcaption{position:absolute;left:12px;bottom:12px;background:rgba(18,18,18,.82);color:#fff;font:500 12px/1 var(--mono);letter-spacing:.06em;padding:8px 10px;border-radius:999px}
+.phone figcaption{position:absolute;left:12px;bottom:12px;background:rgba(244,239,230,.88);color:var(--muted);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font:500 12px/1 var(--mono);letter-spacing:.06em;padding:8px 10px;border-radius:999px}
 .steps{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .steps li{display:grid;grid-template-columns:44px 1fr;gap:var(--s2);padding:var(--s4) 0;border-bottom:1px solid var(--rule)}
 .steps .i{font:500 14px/1.7 var(--mono);color:var(--red-ink)}
@@ -258,7 +258,10 @@ html.js .tick.run{animation:tick var(--tick-d,40s) linear infinite}
 .dip .on img{height:92%;width:auto}
 .fit.shown .dip .on{clip-path:inset(0 0 0 0)}
 .dip .lbl{position:absolute;left:16px;top:14px;font:500 12px/1 var(--mono);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--muted)}
-.fit .phone.side{position:absolute;right:-120px;top:34%;width:200px;transform:rotate(3deg);z-index:3}
+.fit .phone.side{position:absolute;left:50%;top:50%;width:min(26%,230px);margin:0;transform:translate(-50%,-50%);z-index:3;box-shadow:0 30px 60px -18px rgba(18,18,18,.4),0 0 0 6px var(--card),0 0 0 7px var(--rule)}
+html.motion .fit .phone.side[data-r]{transform:translate(-50%,calc(-50% + 20px))}
+html.motion .fit .phone.side[data-r].in{transform:translate(-50%,-50%)}
+.dip .on{justify-content:flex-end;padding-right:7%}
 .fit-foot{max-width:980px;margin:var(--s6) auto 0;display:grid;grid-template-columns:1fr 1fr;gap:var(--s5)}
 .fit-foot p{color:var(--ink-2)}
 
@@ -417,7 +420,14 @@ html.ready .cover .figure{opacity:1;transform:none;transition:opacity .7s var(--
   .day{flex:0 0 31%;scroll-snap-align:start}
   .stage{grid-template-columns:1fr}
   .rail{margin:var(--s4) -16px 0;padding-left:16px;padding-right:16px;scroll-padding-inline:16px}
-  .dip{grid-template-columns:1fr 1fr}.fit .phone.side{position:relative;right:auto;top:auto;grid-column:1/-1;margin:var(--s5) auto;width:200px;transform:none}
+  .fit .phone.side{width:34%;border-radius:22px}
+  .fit .phone.side figcaption{display:none}
+  .dip .on{padding-right:2%}
+  .dip .on img{height:84%}
+  .dip .lbl{left:10px;top:10px}
+  .dip .on .lbl{left:auto;right:10px}
+  .dip > div{aspect-ratio:3/5}
+  .fit .phone.side{width:30%}
   .fit-foot{grid-template-columns:1fr}
   .conc .wrap,.index .wrap,.faq .wrap{grid-template-columns:1fr}
   .index .phone{position:relative;top:0;max-width:220px}
@@ -516,7 +526,7 @@ html.ready .cover .figure{opacity:1;transform:none;transition:opacity .7s var(--
         <div class="gen" id="gen" aria-hidden="true">
           <p class="gen-status mono" id="genStatus">Your closet · 17 pieces</p>
           <div class="gen-prompt" id="genPrompt"><span id="genType"></span><i></i></div>
-          <img class="gen-av" id="genAv" src="img/avatar.webp" alt="" width="392" height="1228">
+          <img class="gen-av" id="genAv" src="img/avatar.webp" alt="" width="530" height="1679">
           <span class="gen-scan" id="genScan"></span>
         </div>
         <button class="gen-pause" id="genPause" type="button" aria-pressed="false" aria-label="Pause the animation"><svg viewBox="0 0 16 16" aria-hidden="true"><rect class="pa" x="4" y="3" width="3" height="10" fill="currentColor"/><rect class="pa" x="9" y="3" width="3" height="10" fill="currentColor"/><path class="pl" d="M5 3l8 5-8 5z" fill="currentColor"/></svg></button>
@@ -613,12 +623,12 @@ html.ready .cover .figure{opacity:1;transform:none;transition:opacity .7s var(--
     <div class="dip">
       <div class="flat" aria-hidden="true">
         <span class="lbl">The pieces</span>
-        <img src="img/black-blazer.webp" alt="" style="left:6%;top:10%;width:42%">
-        <img src="img/rust-sweater.webp" alt="" style="left:52%;top:9%;width:36%">
-        <img src="img/sunglasses.webp" alt="" style="left:55%;top:41%;width:28%">
-        <img src="img/olive-trousers.webp" alt="" style="left:12%;top:47%;width:24%">
-        <img src="img/black-pumps.webp" alt="" style="left:40%;top:60%;width:28%">
-        <img src="img/hobo-bag.webp" alt="" style="left:72%;top:52%;width:20%">
+        <img src="img/black-blazer.webp" alt="" style="left:5%;top:11%;width:38%">
+        <img src="img/rust-sweater.webp" alt="" style="left:40%;top:10%;width:32%">
+        <img src="img/sunglasses.webp" alt="" style="left:44%;top:40%;width:24%">
+        <img src="img/olive-trousers.webp" alt="" style="left:6%;top:44%;width:20%">
+        <img src="img/black-pumps.webp" alt="" style="left:27%;top:65%;width:24%">
+        <img src="img/hobo-bag.webp" alt="" style="left:53%;top:58%;width:13%">
       </div>
       <div class="on" aria-hidden="true">
         <span class="lbl">On you</span>
@@ -793,7 +803,7 @@ mp.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>closeMenu(fal
 
 // week data
 const N={'black-blazer':'Black blazer','rust-sweater':'Rust sweater','olive-trousers':'Olive trousers','black-pumps':'Black pumps','hobo-bag':'Hobo bag','sunglasses':'Round sunglasses','brown-blazer':'Brown blazer','silk-shirt':'Silk shirt','black-trousers':'Black trousers','buckle-flats':'Buckle flats','necklace':'Layered necklace','drop-earrings':'Drop earrings','denim-shirt':'Denim shirt','duffle-coat':'Duffle coat','wide-jeans':'Wide-leg jeans','red-flats':'Red flats','hoops':'Gold hoops'};
-const A={"black-blazer":1.098,"black-pumps":1.024,"black-trousers":.538,"brown-blazer":.887,"buckle-flats":.705,"denim-shirt":.912,"drop-earrings":1.646,"duffle-coat":.643,"hobo-bag":.538,"hoops":.875,"necklace":.85,"olive-trousers":.562,"red-flats":.755,"rust-sweater":.922,"silk-shirt":1.026,"sunglasses":2.378,"wide-jeans":.607};
+const A={"black-blazer":1.092,"black-pumps":1.024,"black-trousers":0.528,"brown-blazer":0.878,"buckle-flats":0.701,"denim-shirt":0.91,"drop-earrings":1.688,"duffle-coat":0.635,"hobo-bag":0.526,"hoops":0.868,"necklace":0.832,"olive-trousers":0.551,"red-flats":0.745,"rust-sweater":0.913,"silk-shirt":0.982,"sunglasses":2.47,"wide-jeans":0.598};
 const L=[
  {oc:'Office',name:'Office Comfort',app:true,p:[['black-blazer',6,6,40],['rust-sweater',40,5,38],['sunglasses',70,12,12],['olive-trousers',12,50,46],['black-pumps',38,62,28],['hobo-bag',68,40,46]]},
  {oc:'Interview',name:'Refined Workspace',app:true,p:[['brown-blazer',6,5,42],['silk-shirt',38,5,40],['necklace',74,6,20],['drop-earrings',73,32,11],['black-trousers',14,50,46],['buckle-flats',44,58,34]]},

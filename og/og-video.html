@@ -29,7 +29,7 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#F4EFE6}
 <div id="tick"><div id="tk"></div></div>
 </div>
 <script>
-const P=[['black-blazer',4,6,40,1.098],['rust-sweater',46,5,36,.922],['sunglasses',30,44,11,2.378],['olive-trousers',8,50,46,.562],['black-pumps',40,60,26,1.024],['hobo-bag',72,44,40,.538]];
+const P=[['black-blazer',4,6,40,1.092],['rust-sweater',46,5,36,0.913],['sunglasses',30,44,11,2.47],['olive-trousers',8,50,46,0.551],['black-pumps',40,60,26,1.024],['hobo-bag',72,44,40,0.526]];
 const board=document.getElementById('board');const els=P.map(([k,x,y,h,a])=>{const i=new Image();i.src='../img/'+k+'.png';i.className='pc';const W=360,H=440;i.style.left=x+'%';i.style.top=y+'%';i.style.height=(h/100*H)+'px';i.style.width=(h/100*H*a)+'px';board.appendChild(i);return i});
 const msg='TIME BEST INVENTIONS 2025   ·   FEATURED IN VOGUE · ELLE · FORTUNE · FORBES   ·   CFDA PARTNER   ·   100M+ OUTFITS GENERATED   ·   FREE ON IPHONE   ·   ';
 document.getElementById('tk').textContent=msg.repeat(6);

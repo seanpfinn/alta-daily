@@ -51,7 +51,7 @@ Hero archetype: **magazine cover**, revised: the masthead was removed at Sean's 
 - Mobile tab bar (Closet · Week · Try on · Get app) with scroll-spy.
 
 ## Images and media
-- **Flora was unavailable** (workspace at its 3-project limit), so no generated imagery is used. Every garment and the cover avatar are **cut out of Alta's own landing-page videos** (`LandingPageHero.mp4`), and posters come from Alta's recordings. Cutouts are upscaled from video frames — replace with Alta's full-resolution product images and avatar renders before launch.
+- **Flora was unavailable** (workspace at its 3-project limit), so no generated imagery is used. Every garment and the cover avatar are **cut out of Alta's own landing-page videos** (`LandingPageHero.mp4`), and posters come from Alta's recordings. Cutouts are taken from native-resolution frames of the video, then enlarged 2× with an EDSR super-resolution model before background removal. Replace them with Alta's full-resolution product images and avatar renders before launch.
 - Alta's three screen recordings (Prettify, DressingRoom, LandingPageHero) are hotlinked from their CloudFront and load only when scrolled into view. Move them to the new host at launch.
 - No stock photography. Image rights belong to Alta.
 
@@ -89,3 +89,8 @@ Removed the serif (Spectral) and every single-word italic accent from the page, 
 ## Revision — 2026-12-07 (mobile nav)
 - Frosted-glass header that extends under the status bar; icon menu button (morphs to an X) opens a full-screen frosted menu with large links and Sign in / Get the app; the tab bar hides while it's open.
 - Tab bar now holds only the quick links and the CTA (logo removed).
+
+## Revision — 2026-12-07 (images + fitting room)
+- Garment and avatar cutouts rebuilt from native 950×1920 video frames (previously screen captures at ~0.7×), super-resolved 2× (EDSR) and re-masked; WebP, 9–41 KB each.
+- Phone recording now sits centered over the seam of the The pieces / On you diptych; flat-lay rearranged to clear it.
+- Captions softened to muted gray (phone labels on light glass; hero caption fully muted).
